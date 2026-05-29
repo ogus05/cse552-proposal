@@ -1,0 +1,138 @@
+{
+  "call_graph": {
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dna_visualisation/execute.py:12:19": [
+      "event.get"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dna_visualisation/execute.py:13:20": [
+      "event.get"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dna_visualisation/execute.py:14:10": [
+      "event.get"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dna_visualisation/execute.py:15:20": [],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dna_visualisation/execute.py:17:21": [
+      "time.time"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dna_visualisation/execute.py:18:4": [
+      "cofunc.storage.Client.download"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dna_visualisation/execute.py:19:20": [
+      "time.time"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dna_visualisation/execute.py:20:11": [
+      "builtins.open",
+      "builtins.open:file_handle.read"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dna_visualisation/execute.py:22:20": [
+      "time.time"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dna_visualisation/execute.py:23:13": [
+      "squiggle.transform"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dna_visualisation/execute.py:24:18": [
+      "time.time"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dna_visualisation/execute.py:27:10": [
+      "io.BytesIO"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dna_visualisation/execute.py:27:21": [
+      "json.dumps"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dna_visualisation/execute.py:28:4": [
+      "buf.seek"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dna_visualisation/execute.py:29:19": [
+      "time.time"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dna_visualisation/execute.py:30:15": [
+      "cofunc.storage.Client.upload_stream"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dna_visualisation/execute.py:31:18": [],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dna_visualisation/execute.py:32:4": []
+  },
+  "early_units": [
+    "external:buf.seek",
+    "external:builtins.open",
+    "external:builtins.open:file_handle.read",
+    "external:cofunc.storage.Client.download",
+    "external:cofunc.storage.Client.upload_stream",
+    "external:event.get",
+    "external:io.BytesIO",
+    "external:json.dumps",
+    "external:squiggle.transform",
+    "external:time.time",
+    "file:UNKNOWN",
+    "func:execute.handler",
+    "module:io",
+    "module:json",
+    "module:squiggle.transform",
+    "module:time",
+    "s3:UNKNOWN",
+    "unknown:unresolved_call"
+  ],
+  "entry": "execute.handler",
+  "function_summaries": {
+    "execute.handler": {
+      "early_units": [
+        "external:buf.seek",
+        "external:builtins.open",
+        "external:builtins.open:file_handle.read",
+        "external:cofunc.storage.Client.download",
+        "external:cofunc.storage.Client.upload_stream",
+        "external:event.get",
+        "external:io.BytesIO",
+        "external:json.dumps",
+        "external:squiggle.transform",
+        "external:time.time",
+        "file:UNKNOWN",
+        "func:execute.handler",
+        "module:io",
+        "module:json",
+        "module:squiggle.transform",
+        "module:time",
+        "s3:UNKNOWN",
+        "unknown:unresolved_call"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    }
+  },
+  "resources": [
+    "file:UNKNOWN",
+    "s3:UNKNOWN"
+  ],
+  "source": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dna_visualisation",
+  "unknowns": [
+    {
+      "detail": "event.get('bucket').get",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dna_visualisation/execute.py",
+      "line": 12,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "event.get('bucket').get",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dna_visualisation/execute.py",
+      "line": 13,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "event.get('object').get",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dna_visualisation/execute.py",
+      "line": 14,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "'/tmp/{}'.format",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dna_visualisation/execute.py",
+      "line": 15,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "json.dumps(result).encode",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dna_visualisation/execute.py",
+      "line": 27,
+      "reason": "unresolved_call"
+    }
+  ],
+  "warnings": []
+}

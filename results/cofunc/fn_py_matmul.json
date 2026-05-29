@@ -1,0 +1,56 @@
+{
+  "call_graph": {
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_matmul/execute.py:12:8": [
+      "int"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_matmul/execute.py:13:13": [
+      "execute.matmul"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_matmul/execute.py:5:8": [
+      "np.random.rand"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_matmul/execute.py:6:8": [
+      "np.random.rand"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_matmul/execute.py:8:8": [
+      "numpy.matmul"
+    ]
+  },
+  "early_units": [
+    "external:int",
+    "external:np.random.rand",
+    "external:numpy.matmul",
+    "func:execute.main",
+    "func:execute.matmul",
+    "module:numpy"
+  ],
+  "entry": "execute.main",
+  "function_summaries": {
+    "execute.main": {
+      "early_units": [
+        "external:int",
+        "external:np.random.rand",
+        "external:numpy.matmul",
+        "func:execute.main",
+        "func:execute.matmul",
+        "module:numpy"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "execute.matmul": {
+      "early_units": [
+        "external:np.random.rand",
+        "external:numpy.matmul",
+        "func:execute.matmul",
+        "module:numpy"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    }
+  },
+  "resources": [],
+  "source": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_matmul",
+  "unknowns": [],
+  "warnings": []
+}

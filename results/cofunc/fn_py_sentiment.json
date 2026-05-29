@@ -1,0 +1,88 @@
+{
+  "call_graph": {
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_sentiment/execute.py:19:12": [
+      "len"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_sentiment/execute.py:41:9": [
+      "execute.analyze"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_sentiment/execute.py:42:9": [
+      "execute.analyze"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_sentiment/execute.py:43:9": [
+      "execute.analyze"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_sentiment/execute.py:9:11": [
+      "textblob.TextBlob"
+    ]
+  },
+  "early_units": [
+    "external:len",
+    "external:textblob.TextBlob",
+    "func:execute.analyze",
+    "func:execute.handler",
+    "module:textblob.TextBlob",
+    "unknown:unsupported_assignment"
+  ],
+  "entry": "execute.handler",
+  "function_summaries": {
+    "execute.analyze": {
+      "early_units": [
+        "external:len",
+        "external:textblob.TextBlob",
+        "func:execute.analyze",
+        "module:textblob.TextBlob",
+        "unknown:unsupported_assignment"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "execute.handler": {
+      "early_units": [
+        "external:len",
+        "external:textblob.TextBlob",
+        "func:execute.analyze",
+        "func:execute.handler",
+        "module:textblob.TextBlob",
+        "unknown:unsupported_assignment"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    }
+  },
+  "resources": [],
+  "source": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_sentiment",
+  "unknowns": [
+    {
+      "detail": "assignment target is unsupported",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_sentiment/execute.py",
+      "line": 16,
+      "reason": "unsupported_assignment"
+    },
+    {
+      "detail": "assignment target is unsupported",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_sentiment/execute.py",
+      "line": 17,
+      "reason": "unsupported_assignment"
+    },
+    {
+      "detail": "assignment target is unsupported",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_sentiment/execute.py",
+      "line": 21,
+      "reason": "unsupported_assignment"
+    },
+    {
+      "detail": "assignment target is unsupported",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_sentiment/execute.py",
+      "line": 22,
+      "reason": "unsupported_assignment"
+    },
+    {
+      "detail": "assignment target is unsupported",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_sentiment/execute.py",
+      "line": 23,
+      "reason": "unsupported_assignment"
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,79 @@
+{
+  "call_graph": {
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dynamic_html/execute.py:10:11": [
+      "event.get"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dynamic_html/execute.py:11:11": [
+      "event.get"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dynamic_html/execute.py:12:15": [
+      "datetime.datetime.now"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dynamic_html/execute.py:13:21": [
+      "random.sample"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dynamic_html/execute.py:13:28": [
+      "range"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dynamic_html/execute.py:14:15": [
+      "jinja2.Template"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dynamic_html/execute.py:14:24": [
+      "builtins.open",
+      "builtins.open:file_handle.read"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dynamic_html/execute.py:14:29": [
+      "os.path.join"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dynamic_html/execute.py:15:11": [
+      "template.render"
+    ]
+  },
+  "early_units": [
+    "external:builtins.open",
+    "external:builtins.open:file_handle.read",
+    "external:datetime.datetime.now",
+    "external:event.get",
+    "external:jinja2.Template",
+    "external:os.path.join",
+    "external:random.sample",
+    "external:range",
+    "external:template.render",
+    "file:UNKNOWN",
+    "func:execute.handler",
+    "module:datetime.datetime",
+    "module:jinja2.Template",
+    "module:os.path",
+    "module:random.sample"
+  ],
+  "entry": "execute.handler",
+  "function_summaries": {
+    "execute.handler": {
+      "early_units": [
+        "external:builtins.open",
+        "external:builtins.open:file_handle.read",
+        "external:datetime.datetime.now",
+        "external:event.get",
+        "external:jinja2.Template",
+        "external:os.path.join",
+        "external:random.sample",
+        "external:range",
+        "external:template.render",
+        "file:UNKNOWN",
+        "func:execute.handler",
+        "module:datetime.datetime",
+        "module:jinja2.Template",
+        "module:os.path",
+        "module:random.sample"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    }
+  },
+  "resources": [
+    "file:UNKNOWN"
+  ],
+  "source": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_dynamic_html",
+  "unknowns": [],
+  "warnings": []
+}

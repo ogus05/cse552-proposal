@@ -1,0 +1,75 @@
+{
+  "call_graph": {
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_gzip/execute.py:10:12": [
+      "time.time"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_gzip/execute.py:11:9": [
+      "builtins.open"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_gzip/execute.py:12:16": [
+      "os.urandom"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_gzip/execute.py:12:8": [
+      "builtins.open:file_handle.write"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_gzip/execute.py:15:9": [
+      "builtins.open"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_gzip/execute.py:16:16": [
+      "time.time"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_gzip/execute.py:17:13": [
+      "gzip.open"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_gzip/execute.py:18:12": [
+      "gz.writelines"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_gzip/execute.py:21:31": [
+      "str"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_gzip/execute.py:22:39": [
+      "str"
+    ]
+  },
+  "early_units": [
+    "external:builtins.open",
+    "external:builtins.open:file_handle.write",
+    "external:gz.writelines",
+    "external:gzip.open",
+    "external:os.urandom",
+    "external:str",
+    "external:time.time",
+    "file:/tmp/file",
+    "func:execute.handler",
+    "module:gzip",
+    "module:os",
+    "module:time"
+  ],
+  "entry": "execute.handler",
+  "function_summaries": {
+    "execute.handler": {
+      "early_units": [
+        "external:builtins.open",
+        "external:builtins.open:file_handle.write",
+        "external:gz.writelines",
+        "external:gzip.open",
+        "external:os.urandom",
+        "external:str",
+        "external:time.time",
+        "file:/tmp/file",
+        "func:execute.handler",
+        "module:gzip",
+        "module:os",
+        "module:time"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    }
+  },
+  "resources": [
+    "file:/tmp/file"
+  ],
+  "source": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_gzip",
+  "unknowns": [],
+  "warnings": []
+}

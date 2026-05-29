@@ -1,0 +1,71 @@
+{
+  "call_graph": {
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_finra/fn_py_finra_fetch_fast/execute.py:13:4": [
+      "execute.fetch_data"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_finra/fn_py_finra_fetch_fast/execute.py:7:11": [
+      "requests.get"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_finra/fn_py_finra_fetch_fast/execute.py:8:19": [
+      "resp.content.decode"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_finra/fn_py_finra_fetch_fast/execute.py:9:11": [
+      "pandas.read_csv"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_finra/fn_py_finra_fetch_fast/execute.py:9:23": [
+      "io.StringIO"
+    ]
+  },
+  "early_units": [
+    "external:io.StringIO",
+    "external:pandas.read_csv",
+    "external:requests.get",
+    "external:resp.content.decode",
+    "func:execute.fetch_data",
+    "func:execute.handler",
+    "module:io",
+    "module:pandas",
+    "module:requests",
+    "url:UNKNOWN"
+  ],
+  "entry": "execute.handler",
+  "function_summaries": {
+    "execute.fetch_data": {
+      "early_units": [
+        "external:io.StringIO",
+        "external:pandas.read_csv",
+        "external:requests.get",
+        "external:resp.content.decode",
+        "func:execute.fetch_data",
+        "module:io",
+        "module:pandas",
+        "module:requests",
+        "url:UNKNOWN"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "execute.handler": {
+      "early_units": [
+        "external:io.StringIO",
+        "external:pandas.read_csv",
+        "external:requests.get",
+        "external:resp.content.decode",
+        "func:execute.fetch_data",
+        "func:execute.handler",
+        "module:io",
+        "module:pandas",
+        "module:requests",
+        "url:UNKNOWN"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    }
+  },
+  "resources": [
+    "url:UNKNOWN"
+  ],
+  "source": "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_finra/fn_py_finra_fetch_fast",
+  "unknowns": [],
+  "warnings": []
+}

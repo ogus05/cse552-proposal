@@ -1,0 +1,138 @@
+{
+  "call_graph": {
+    "serverless-faas-workbench/aws/cpu-memory/model_training/lambda_function.py:20:15": [
+      "sentence.lower"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_training/lambda_function.py:21:15": [
+      "cleanup_re.sub"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_training/lambda_function.py:31:10": [
+      "boto3.s3.Client.get_object"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_training/lambda_function.py:32:21": [
+      "io.BytesIO"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_training/lambda_function.py:32:9": [
+      "pandas.read_csv"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_training/lambda_function.py:34:12": [
+      "time.time"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_training/lambda_function.py:37:19": [
+      "sklearn.feature_extraction.text.TfidfVectorizer"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_training/lambda_function.py:39:12": [
+      "tfidf_vector.transform"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_training/lambda_function.py:41:12": [
+      "sklearn.linear_model.LogisticRegression"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_training/lambda_function.py:42:4": [
+      "model.fit"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_training/lambda_function.py:46:4": [
+      "sklearn.externals.joblib.dump"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_training/lambda_function.py:48:4": [
+      "boto3.s3.Client.upload_file"
+    ]
+  },
+  "early_units": [
+    "external:boto3.s3.Client.get_object",
+    "external:boto3.s3.Client.upload_file",
+    "external:io.BytesIO",
+    "external:model.fit",
+    "external:pandas.read_csv",
+    "external:sklearn.externals.joblib.dump",
+    "external:sklearn.feature_extraction.text.TfidfVectorizer",
+    "external:sklearn.linear_model.LogisticRegression",
+    "external:tfidf_vector.transform",
+    "external:time.time",
+    "func:lambda_function.lambda_handler",
+    "module:io",
+    "module:pandas",
+    "module:sklearn.externals.joblib",
+    "module:sklearn.feature_extraction.text.TfidfVectorizer",
+    "module:sklearn.linear_model.LogisticRegression",
+    "module:time.time",
+    "s3:UNKNOWN",
+    "unknown:unresolved_call",
+    "unknown:unsupported_assignment"
+  ],
+  "entry": "lambda_function.lambda_handler",
+  "function_summaries": {
+    "lambda_function.cleanup": {
+      "early_units": [
+        "external:cleanup_re.sub",
+        "external:sentence.lower",
+        "func:lambda_function.cleanup",
+        "unknown:unresolved_call"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "lambda_function.lambda_handler": {
+      "early_units": [
+        "external:boto3.s3.Client.get_object",
+        "external:boto3.s3.Client.upload_file",
+        "external:io.BytesIO",
+        "external:model.fit",
+        "external:pandas.read_csv",
+        "external:sklearn.externals.joblib.dump",
+        "external:sklearn.feature_extraction.text.TfidfVectorizer",
+        "external:sklearn.linear_model.LogisticRegression",
+        "external:tfidf_vector.transform",
+        "external:time.time",
+        "func:lambda_function.lambda_handler",
+        "module:io",
+        "module:pandas",
+        "module:sklearn.externals.joblib",
+        "module:sklearn.feature_extraction.text.TfidfVectorizer",
+        "module:sklearn.linear_model.LogisticRegression",
+        "module:time.time",
+        "s3:UNKNOWN",
+        "unknown:unresolved_call",
+        "unknown:unsupported_assignment"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    }
+  },
+  "resources": [
+    "s3:UNKNOWN"
+  ],
+  "source": "serverless-faas-workbench/aws/cpu-memory/model_training",
+  "unknowns": [
+    {
+      "detail": "cleanup_re.sub(' ', sentence).strip",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_training/lambda_function.py",
+      "line": 21,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "obj['Body'].read",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_training/lambda_function.py",
+      "line": 32,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "df['Text'].apply",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_training/lambda_function.py",
+      "line": 35,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "assignment target is unsupported",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_training/lambda_function.py",
+      "line": 35,
+      "reason": "unsupported_assignment"
+    },
+    {
+      "detail": "TfidfVectorizer(min_df=100).fit",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_training/lambda_function.py",
+      "line": 37,
+      "reason": "unresolved_call"
+    }
+  ],
+  "warnings": []
+}

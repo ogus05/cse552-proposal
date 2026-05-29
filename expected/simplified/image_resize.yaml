@@ -1,0 +1,9 @@
+benchmark: image_resize
+entry: app.handler
+expected:
+  early_units:
+    - func:app.handler
+    - func:app.load_image
+    - module:PIL.Image
+    - external:PIL.Image.open
+    - file:data/input.jpg.placeholder

@@ -1,0 +1,45 @@
+{
+  "call_graph": {
+    "serverless-faas-workbench/aws/network/s3_download_upload/lambda_function.py:14:12": [
+      "time.time"
+    ],
+    "serverless-faas-workbench/aws/network/s3_download_upload/lambda_function.py:15:4": [
+      "boto3.s3.Client.download_file"
+    ],
+    "serverless-faas-workbench/aws/network/s3_download_upload/lambda_function.py:18:12": [
+      "time.time"
+    ],
+    "serverless-faas-workbench/aws/network/s3_download_upload/lambda_function.py:19:4": [
+      "boto3.s3.Client.upload_file"
+    ]
+  },
+  "early_units": [
+    "external:boto3.s3.Client.download_file",
+    "external:boto3.s3.Client.upload_file",
+    "external:time.time",
+    "func:lambda_function.lambda_handler",
+    "module:time.time",
+    "s3:UNKNOWN"
+  ],
+  "entry": "lambda_function.lambda_handler",
+  "function_summaries": {
+    "lambda_function.lambda_handler": {
+      "early_units": [
+        "external:boto3.s3.Client.download_file",
+        "external:boto3.s3.Client.upload_file",
+        "external:time.time",
+        "func:lambda_function.lambda_handler",
+        "module:time.time",
+        "s3:UNKNOWN"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    }
+  },
+  "resources": [
+    "s3:UNKNOWN"
+  ],
+  "source": "serverless-faas-workbench/aws/network/s3_download_upload",
+  "unknowns": [],
+  "warnings": []
+}

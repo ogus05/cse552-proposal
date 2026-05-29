@@ -1,0 +1,101 @@
+{
+  "call_graph": {
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_float/execute.py:10:17": [
+      "math.sqrt"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_float/execute.py:18:34": [
+      "time.time"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_float/execute.py:19:8": [
+      "int"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_float/execute.py:21:14": [
+      "execute.float_operations"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_float/execute.py:23:35": [
+      "time.time"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_float/execute.py:6:12": [
+      "time.time"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_float/execute.py:7:13": [
+      "range"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_float/execute.py:8:16": [
+      "math.sin"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_float/execute.py:9:16": [
+      "math.cos"
+    ]
+  },
+  "early_units": [
+    "external:int",
+    "external:math.cos",
+    "external:math.sin",
+    "external:math.sqrt",
+    "external:range",
+    "external:time.time",
+    "func:execute.float_operations",
+    "func:execute.main",
+    "module:math",
+    "module:time",
+    "unknown:unsupported_assignment"
+  ],
+  "entry": "execute.main",
+  "function_summaries": {
+    "execute.float_operations": {
+      "early_units": [
+        "external:math.cos",
+        "external:math.sin",
+        "external:math.sqrt",
+        "external:range",
+        "external:time.time",
+        "func:execute.float_operations",
+        "module:math",
+        "module:time"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "execute.main": {
+      "early_units": [
+        "external:int",
+        "external:math.cos",
+        "external:math.sin",
+        "external:math.sqrt",
+        "external:range",
+        "external:time.time",
+        "func:execute.float_operations",
+        "func:execute.main",
+        "module:math",
+        "module:time",
+        "unknown:unsupported_assignment"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    }
+  },
+  "resources": [],
+  "source": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_float",
+  "unknowns": [
+    {
+      "detail": "assignment target is unsupported",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_float/execute.py",
+      "line": 18,
+      "reason": "unsupported_assignment"
+    },
+    {
+      "detail": "assignment target is unsupported",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_float/execute.py",
+      "line": 22,
+      "reason": "unsupported_assignment"
+    },
+    {
+      "detail": "assignment target is unsupported",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_float/execute.py",
+      "line": 23,
+      "reason": "unsupported_assignment"
+    }
+  ],
+  "warnings": []
+}

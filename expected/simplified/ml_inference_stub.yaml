@@ -1,0 +1,10 @@
+benchmark: ml_inference_stub
+entry: app.handler
+expected:
+  early_units:
+    - func:app.handler
+    - func:app.load_model
+    - func:app.preprocess
+    - module:torch
+    - external:torch.load
+    - model:data/model.pkl

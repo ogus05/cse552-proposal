@@ -1,0 +1,70 @@
+{
+  "call_graph": {
+    "serverless-faas-workbench/aws/cpu-memory/matmul/lambda_function.py:10:8": [
+      "numpy.matmul"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/matmul/lambda_function.py:16:8": [
+      "int"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/matmul/lambda_function.py:17:13": [
+      "lambda_function.matmul"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/matmul/lambda_function.py:18:4": [
+      "print"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/matmul/lambda_function.py:6:8": [
+      "np.random.rand"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/matmul/lambda_function.py:7:8": [
+      "np.random.rand"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/matmul/lambda_function.py:9:12": [
+      "time.time"
+    ]
+  },
+  "early_units": [
+    "external:int",
+    "external:np.random.rand",
+    "external:numpy.matmul",
+    "external:print",
+    "external:time.time",
+    "func:lambda_function.lambda_handler",
+    "func:lambda_function.matmul",
+    "module:numpy",
+    "module:time.time"
+  ],
+  "entry": "lambda_function.lambda_handler",
+  "function_summaries": {
+    "lambda_function.lambda_handler": {
+      "early_units": [
+        "external:int",
+        "external:np.random.rand",
+        "external:numpy.matmul",
+        "external:print",
+        "external:time.time",
+        "func:lambda_function.lambda_handler",
+        "func:lambda_function.matmul",
+        "module:numpy",
+        "module:time.time"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    },
+    "lambda_function.matmul": {
+      "early_units": [
+        "external:np.random.rand",
+        "external:numpy.matmul",
+        "external:time.time",
+        "func:lambda_function.matmul",
+        "module:numpy",
+        "module:time.time"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    }
+  },
+  "resources": [],
+  "source": "serverless-faas-workbench/aws/cpu-memory/matmul",
+  "unknowns": [],
+  "warnings": []
+}

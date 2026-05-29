@@ -1,0 +1,195 @@
+{
+  "call_graph": {
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py:25:12": [
+      "cv2.VideoCapture"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py:27:12": [
+      "int"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py:27:16": [
+      "video.get"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py:28:13": [
+      "int"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py:28:17": [
+      "video.get"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py:30:13": [
+      "cv2.VideoWriter_fourcc"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py:31:10": [
+      "cv2.VideoWriter"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py:33:12": [
+      "time.time"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py:34:10": [
+      "video.isOpened"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py:35:21": [
+      "video.read"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py:38:25": [
+      "cv2.cvtColor"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py:40:12": [
+      "cv2.imwrite"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py:41:25": [
+      "cv2.imread"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py:42:12": [
+      "out.write"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py:48:4": [
+      "video.release"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py:49:4": [
+      "out.release"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py:59:34": [
+      "time.time"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py:68:16": [
+      "boto3.client"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py:73:38": [
+      "uuid.uuid4"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py:75:12": [
+      "time.time"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py:76:4": [
+      "boto3.s3.Client.download_file"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py:81:44": [
+      "execute.video_processing"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py:84:12": [
+      "time.time"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py:85:4": [
+      "boto3.s3.Client.upload_file"
+    ]
+  },
+  "early_units": [
+    "external:boto3.client",
+    "external:boto3.s3.Client.download_file",
+    "external:boto3.s3.Client.upload_file",
+    "external:cv2.VideoCapture",
+    "external:cv2.VideoWriter",
+    "external:cv2.VideoWriter_fourcc",
+    "external:cv2.cvtColor",
+    "external:cv2.imread",
+    "external:cv2.imwrite",
+    "external:int",
+    "external:out.release",
+    "external:out.write",
+    "external:time.time",
+    "external:uuid.uuid4",
+    "external:video.get",
+    "external:video.isOpened",
+    "external:video.read",
+    "external:video.release",
+    "func:execute.main",
+    "func:execute.video_processing",
+    "module:boto3",
+    "module:cv2",
+    "module:time",
+    "module:uuid",
+    "s3:UNKNOWN",
+    "unknown:unresolved_call",
+    "unknown:unsupported_assignment"
+  ],
+  "entry": "execute.main",
+  "function_summaries": {
+    "execute.main": {
+      "early_units": [
+        "external:boto3.client",
+        "external:boto3.s3.Client.download_file",
+        "external:boto3.s3.Client.upload_file",
+        "external:cv2.VideoCapture",
+        "external:cv2.VideoWriter",
+        "external:cv2.VideoWriter_fourcc",
+        "external:cv2.cvtColor",
+        "external:cv2.imread",
+        "external:cv2.imwrite",
+        "external:int",
+        "external:out.release",
+        "external:out.write",
+        "external:time.time",
+        "external:uuid.uuid4",
+        "external:video.get",
+        "external:video.isOpened",
+        "external:video.read",
+        "external:video.release",
+        "func:execute.main",
+        "func:execute.video_processing",
+        "module:boto3",
+        "module:cv2",
+        "module:time",
+        "module:uuid",
+        "s3:UNKNOWN",
+        "unknown:unresolved_call",
+        "unknown:unsupported_assignment"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    },
+    "execute.video_processing": {
+      "early_units": [
+        "external:cv2.VideoCapture",
+        "external:cv2.VideoWriter",
+        "external:cv2.VideoWriter_fourcc",
+        "external:cv2.cvtColor",
+        "external:cv2.imread",
+        "external:cv2.imwrite",
+        "external:int",
+        "external:out.release",
+        "external:out.write",
+        "external:time.time",
+        "external:video.get",
+        "external:video.isOpened",
+        "external:video.read",
+        "external:video.release",
+        "func:execute.video_processing",
+        "module:cv2",
+        "module:time"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    }
+  },
+  "resources": [
+    "s3:UNKNOWN"
+  ],
+  "source": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing",
+  "unknowns": [
+    {
+      "detail": "assignment target is unsupported",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py",
+      "line": 59,
+      "reason": "unsupported_assignment"
+    },
+    {
+      "detail": "'{}{}'.format",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py",
+      "line": 73,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "assignment target is unsupported",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py",
+      "line": 78,
+      "reason": "unsupported_assignment"
+    },
+    {
+      "detail": "assignment target is unsupported",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_video_processing/execute.py",
+      "line": 82,
+      "reason": "unsupported_assignment"
+    }
+  ],
+  "warnings": []
+}

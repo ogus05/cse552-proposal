@@ -1,0 +1,64 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Serverless FaaS Workbench Analysis</title>
+<style>
+body{font-family:Arial,sans-serif;margin:24px;color:#0f172a;background:#f8fafc}
+h1{font-size:28px}
+.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:18px 0}
+.card{background:white;border:1px solid #dbe3ef;border-radius:8px;padding:14px}
+.card strong{display:block;font-size:24px}
+.card span{color:#475569;font-size:13px}
+img{display:block;max-width:100%;background:white;border:1px solid #dbe3ef;border-radius:8px;margin:18px 0}
+table{border-collapse:collapse;width:100%;background:white}
+th,td{border-bottom:1px solid #e2e8f0;padding:8px;text-align:left;font-size:13px}
+th{background:#eaf0f7}
+</style>
+</head>
+<body>
+<h1>Serverless FaaS Workbench Unique Function Analysis</h1>
+<p>Duplicate provider implementations are collapsed by workload. Representative priority: AWS, OpenWhisk, Google, Azure.</p>
+<div class="cards"><div class='card'><strong>26</strong><span>Unique workloads</span></div>
+<div class='card'><strong>26</strong><span>Analyzed OK</span></div>
+<div class='card'><strong>425</strong><span>Total early units</span></div>
+<div class='card'><strong>19</strong><span>Total resources</span></div>
+<div class='card'><strong>90</strong><span>Total unknowns</span></div></div>
+<img src="workbench_graph_early_units.svg" alt="Early units graph">
+<img src="workbench_graph_resources.svg" alt="Resources graph">
+<img src="workbench_graph_unknowns.svg" alt="Unknowns graph">
+<img src="workbench_graph_unit_kinds.svg" alt="Unit kinds graph">
+<h2>Summary Table</h2>
+<table>
+<thead><tr><th>Workload</th><th>Provider</th><th>Status</th><th>Early Units</th><th>Resources</th><th>Unknowns</th><th>Files</th><th>Models</th><th>S3</th></tr></thead>
+<tbody>
+<tr><td>cpu-memory/chameleon</td><td>aws</td><td>ok</td><td>10</td><td>0</td><td>2</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>cpu-memory/feature_generation/feature_extractor</td><td>aws</td><td>ok</td><td>17</td><td>1</td><td>8</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>cpu-memory/feature_generation/feature_reducer</td><td>aws</td><td>ok</td><td>17</td><td>1</td><td>6</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>cpu-memory/feature_generation/get_job_status</td><td>aws</td><td>ok</td><td>8</td><td>0</td><td>2</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>cpu-memory/feature_generation/orchestrator</td><td>aws</td><td>ok</td><td>14</td><td>0</td><td>2</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>cpu-memory/float_operation</td><td>aws</td><td>ok</td><td>11</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>cpu-memory/image_processing</td><td>aws</td><td>ok</td><td>27</td><td>2</td><td>2</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>cpu-memory/linpack</td><td>aws</td><td>ok</td><td>12</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>cpu-memory/mapreduce/driver</td><td>aws</td><td>ok</td><td>22</td><td>0</td><td>7</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>cpu-memory/mapreduce/mapper</td><td>aws</td><td>ok</td><td>14</td><td>1</td><td>5</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>cpu-memory/mapreduce/reducer</td><td>aws</td><td>ok</td><td>12</td><td>1</td><td>5</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>cpu-memory/matmul</td><td>aws</td><td>ok</td><td>9</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>cpu-memory/model_serving/cnn_image_classification</td><td>aws</td><td>ok</td><td>52</td><td>1</td><td>21</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>cpu-memory/model_serving/ml_lr_prediction</td><td>aws</td><td>ok</td><td>16</td><td>1</td><td>9</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>cpu-memory/model_serving/ml_video_face_detection</td><td>aws</td><td>ok</td><td>28</td><td>1</td><td>6</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>cpu-memory/model_serving/rnn_generate_character_level</td><td>aws</td><td>ok</td><td>18</td><td>3</td><td>0</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>cpu-memory/model_training</td><td>aws</td><td>ok</td><td>20</td><td>1</td><td>7</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>cpu-memory/pyaes</td><td>aws</td><td>ok</td><td>11</td><td>0</td><td>2</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>cpu-memory/video_processing</td><td>aws</td><td>ok</td><td>24</td><td>1</td><td>2</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>disk/dd</td><td>aws</td><td>ok</td><td>9</td><td>1</td><td>2</td><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>disk/gzip_compression</td><td>aws</td><td>ok</td><td>12</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>disk/random_disk_io</td><td>aws</td><td>ok</td><td>22</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>disk/sequential_disk_io</td><td>aws</td><td>ok</td><td>18</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>network/iPerf3</td><td>aws</td><td>ok</td><td>5</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>network/json_dumps_loads</td><td>aws</td><td>ok</td><td>11</td><td>0</td><td>2</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>network/object_storage_download_upload</td><td>aws</td><td>ok</td><td>6</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+</tbody>
+</table>
+</body>
+</html>

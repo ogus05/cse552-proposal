@@ -1,0 +1,7 @@
+benchmark: unknown_eval.py
+entry: unknown_eval.handler
+expected:
+  early_units:
+    - func:unknown_eval.handler
+    - unknown:eval
+    - unknown:unresolved_call

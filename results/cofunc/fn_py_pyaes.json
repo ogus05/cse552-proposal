@@ -1,0 +1,69 @@
+{
+  "call_graph": {
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_pyaes/execute.py:15:14": [
+      "execute.generate"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_pyaes/execute.py:20:17": [
+      "range"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_pyaes/execute.py:21:14": [
+      "pyaes.AESModeOfOperationCTR"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_pyaes/execute.py:22:21": [
+      "aes.encrypt"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_pyaes/execute.py:24:14": [
+      "pyaes.AESModeOfOperationCTR"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_pyaes/execute.py:25:20": [
+      "aes.decrypt"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_pyaes/execute.py:8:11": []
+  },
+  "early_units": [
+    "external:aes.decrypt",
+    "external:aes.encrypt",
+    "external:pyaes.AESModeOfOperationCTR",
+    "external:range",
+    "func:execute.generate",
+    "func:execute.main",
+    "module:pyaes",
+    "unknown:unresolved_call"
+  ],
+  "entry": "execute.main",
+  "function_summaries": {
+    "execute.generate": {
+      "early_units": [
+        "func:execute.generate",
+        "unknown:unresolved_call"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "execute.main": {
+      "early_units": [
+        "external:aes.decrypt",
+        "external:aes.encrypt",
+        "external:pyaes.AESModeOfOperationCTR",
+        "external:range",
+        "func:execute.generate",
+        "func:execute.main",
+        "module:pyaes",
+        "unknown:unresolved_call"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    }
+  },
+  "resources": [],
+  "source": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_pyaes",
+  "unknowns": [
+    {
+      "detail": "''.join",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_pyaes/execute.py",
+      "line": 8,
+      "reason": "unresolved_call"
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,129 @@
+output_apis:
+  - send_output
+  - respond
+  - flask.Response
+  - requests.post
+  - boto3.s3.Client.put_object
+  - boto3.s3.Client.upload_file
+  - azure.functions.HttpResponse
+
+resource_apis:
+  builtins.open:
+    kind: file
+    path_arg: 0
+    returns: file_handle
+  pathlib.Path.open:
+    kind: file
+    receiver_is_path: true
+    returns: file_handle
+  PIL.Image.open:
+    kind: file
+    path_arg: 0
+    returns: image
+  torch.load:
+    kind: model
+    path_arg: 0
+    returns: model
+  joblib.load:
+    kind: model
+    path_arg: 0
+    returns: model
+  pickle.load:
+    kind: model
+    path_arg: 0
+    returns: object
+  requests.get:
+    kind: url
+    url_arg: 0
+    returns: response
+  urllib.request.urlretrieve:
+    kind: url
+    url_arg: 0
+    returns: file
+  boto3.client:
+    kind: object_factory
+    service_arg: 0
+    returns_by_string:
+      s3: boto3.s3.Client
+  boto3.s3.Client.get_object:
+    kind: s3_read
+    bucket_kw: Bucket
+    key_kw: Key
+    returns: object
+  boto3.s3.Client.download_file:
+    kind: s3_read
+    bucket_arg: 0
+    key_arg: 1
+    returns: object
+  boto3.s3.Client.put_object:
+    kind: s3_write_output
+    bucket_kw: Bucket
+    key_kw: Key
+    output: true
+  boto3.s3.Client.upload_file:
+    kind: s3_write_output
+    bucket_arg: 1
+    key_arg: 2
+    output: true
+  minio.Minio:
+    kind: object_factory
+    returns: minio.Minio
+  minio.Minio.fget_object:
+    kind: s3_read
+    bucket_arg: 0
+    key_arg: 1
+    returns: object
+  minio.Minio.get_object:
+    kind: s3_read
+    bucket_arg: 0
+    key_arg: 1
+    returns: object
+  minio.Minio.list_objects:
+    kind: s3_read
+    bucket_arg: 0
+    key_arg: 1
+    returns: object
+  minio.Minio.fput_object:
+    kind: s3_write_output
+    bucket_arg: 0
+    key_arg: 1
+    output: true
+  minio.Minio.put_object:
+    kind: s3_write_output
+    bucket_arg: 0
+    key_arg: 1
+    output: true
+  storage.storage.get_instance:
+    kind: object_factory
+    returns: cofunc.storage.Client
+  cofunc.storage.Client.download:
+    kind: s3_read
+    bucket_arg: 0
+    key_arg: 1
+    returns: object
+  cofunc.storage.Client.download_stream:
+    kind: s3_read
+    bucket_arg: 0
+    key_arg: 1
+    returns: object
+  cofunc.storage.Client.download_directory:
+    kind: s3_read
+    bucket_arg: 0
+    key_arg: 1
+    returns: object
+  cofunc.storage.Client.upload:
+    kind: s3_write_output
+    bucket_arg: 0
+    key_arg: 1
+    output: true
+  cofunc.storage.Client.upload_stream:
+    kind: s3_write_output
+    bucket_arg: 0
+    key_arg: 1
+    output: true
+  chameleon.PageTemplate:
+    kind: object_factory
+    returns: chameleon.PageTemplate
+  chameleon.PageTemplate.render:
+    kind: external_call
+    returns: object

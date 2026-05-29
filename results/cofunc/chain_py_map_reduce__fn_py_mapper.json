@@ -1,0 +1,88 @@
+{
+  "call_graph": {
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_map_reduce/fn_py_mapper/execute.py:20:16": [
+      "boto3.client"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_map_reduce/fn_py_mapper/execute.py:30:11": [
+      "src_keys.split"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_map_reduce/fn_py_mapper/execute.py:34:19": [
+      "boto3.s3.Client.get_object"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_map_reduce/fn_py_mapper/execute.py:35:19": [],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_map_reduce/fn_py_mapper/execute.py:37:20": [
+      "contents.decode"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_map_reduce/fn_py_mapper/execute.py:45:4": [
+      "boto3.s3.Client.put_object"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_map_reduce/fn_py_mapper/execute.py:45:48": [
+      "str"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_map_reduce/fn_py_mapper/execute.py:45:69": [
+      "json.dumps"
+    ]
+  },
+  "early_units": [
+    "external:boto3.client",
+    "external:boto3.s3.Client.get_object",
+    "external:boto3.s3.Client.put_object",
+    "external:contents.decode",
+    "external:json.dumps",
+    "external:src_keys.split",
+    "external:str",
+    "func:execute.handler",
+    "module:boto3",
+    "module:json",
+    "s3:UNKNOWN",
+    "unknown:unresolved_call",
+    "unknown:unsupported_assignment"
+  ],
+  "entry": "execute.handler",
+  "function_summaries": {
+    "execute.handler": {
+      "early_units": [
+        "external:boto3.client",
+        "external:boto3.s3.Client.get_object",
+        "external:boto3.s3.Client.put_object",
+        "external:contents.decode",
+        "external:json.dumps",
+        "external:src_keys.split",
+        "external:str",
+        "func:execute.handler",
+        "module:boto3",
+        "module:json",
+        "s3:UNKNOWN",
+        "unknown:unresolved_call",
+        "unknown:unsupported_assignment"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    }
+  },
+  "resources": [
+    "s3:UNKNOWN"
+  ],
+  "source": "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_map_reduce/fn_py_mapper",
+  "unknowns": [
+    {
+      "detail": "assignment target is unsupported",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_map_reduce/fn_py_mapper/execute.py",
+      "line": 28,
+      "reason": "unsupported_assignment"
+    },
+    {
+      "detail": "response['Body'].read",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_map_reduce/fn_py_mapper/execute.py",
+      "line": 35,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "contents.decode('utf-8').split",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_map_reduce/fn_py_mapper/execute.py",
+      "line": 37,
+      "reason": "unresolved_call"
+    }
+  ],
+  "warnings": []
+}

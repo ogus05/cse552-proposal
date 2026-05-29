@@ -1,0 +1,278 @@
+{
+  "call_graph": {
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/lambda_function.py:14:12": [
+      "time.time"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/lambda_function.py:15:9": [
+      "PIL.Image.open"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/lambda_function.py:17:21": [
+      "ops.flip"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/lambda_function.py:18:21": [
+      "ops.rotate"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/lambda_function.py:19:21": [
+      "ops.filter"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/lambda_function.py:20:21": [
+      "ops.gray_scale"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/lambda_function.py:21:21": [
+      "ops.resize"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/lambda_function.py:32:20": [],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/lambda_function.py:32:39": [
+      "uuid.uuid4"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/lambda_function.py:34:4": [
+      "boto3.s3.Client.download_file"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/lambda_function.py:36:25": [
+      "lambda_function.image_processing"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/lambda_function.py:39:8": [
+      "boto3.s3.Client.upload_file"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:10:4": [
+      "img.save"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:11:4": [
+      "path_list.append"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:14:10": [
+      "image.transpose"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:15:4": [
+      "img.save"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:16:4": [
+      "path_list.append"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:24:10": [
+      "image.transpose"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:25:4": [
+      "img.save"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:26:4": [
+      "path_list.append"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:29:10": [
+      "image.transpose"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:30:4": [
+      "img.save"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:31:4": [
+      "path_list.append"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:34:10": [
+      "image.transpose"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:35:4": [
+      "img.save"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:36:4": [
+      "path_list.append"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:44:10": [
+      "image.filter"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:45:4": [
+      "img.save"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:46:4": [
+      "path_list.append"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:49:10": [
+      "image.filter"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:50:4": [
+      "img.save"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:51:4": [
+      "path_list.append"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:54:10": [
+      "image.filter"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:55:4": [
+      "img.save"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:56:4": [
+      "path_list.append"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:63:10": [
+      "image.convert"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:64:4": [
+      "img.save"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:70:4": [
+      "image.thumbnail"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:71:4": [
+      "image.save"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/image_processing/ops.py:9:10": [
+      "image.transpose"
+    ]
+  },
+  "early_units": [
+    "external:PIL.Image.open",
+    "external:boto3.s3.Client.download_file",
+    "external:boto3.s3.Client.upload_file",
+    "external:image.convert",
+    "external:image.filter",
+    "external:image.save",
+    "external:image.thumbnail",
+    "external:image.transpose",
+    "external:img.save",
+    "external:path_list.append",
+    "external:time.time",
+    "external:uuid.uuid4",
+    "file:UNKNOWN",
+    "func:lambda_function.image_processing",
+    "func:lambda_function.lambda_handler",
+    "func:ops.filter",
+    "func:ops.flip",
+    "func:ops.gray_scale",
+    "func:ops.resize",
+    "func:ops.rotate",
+    "module:PIL.Image",
+    "module:PIL.ImageFilter",
+    "module:ops",
+    "module:time.time",
+    "module:uuid",
+    "s3:UNKNOWN",
+    "unknown:unresolved_call"
+  ],
+  "entry": "lambda_function.lambda_handler",
+  "function_summaries": {
+    "lambda_function.image_processing": {
+      "early_units": [
+        "external:PIL.Image.open",
+        "external:image.convert",
+        "external:image.filter",
+        "external:image.save",
+        "external:image.thumbnail",
+        "external:image.transpose",
+        "external:img.save",
+        "external:path_list.append",
+        "external:time.time",
+        "file:UNKNOWN",
+        "func:lambda_function.image_processing",
+        "func:ops.filter",
+        "func:ops.flip",
+        "func:ops.gray_scale",
+        "func:ops.resize",
+        "func:ops.rotate",
+        "module:PIL.Image",
+        "module:PIL.ImageFilter",
+        "module:ops",
+        "module:time.time"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "lambda_function.lambda_handler": {
+      "early_units": [
+        "external:PIL.Image.open",
+        "external:boto3.s3.Client.download_file",
+        "external:boto3.s3.Client.upload_file",
+        "external:image.convert",
+        "external:image.filter",
+        "external:image.save",
+        "external:image.thumbnail",
+        "external:image.transpose",
+        "external:img.save",
+        "external:path_list.append",
+        "external:time.time",
+        "external:uuid.uuid4",
+        "file:UNKNOWN",
+        "func:lambda_function.image_processing",
+        "func:lambda_function.lambda_handler",
+        "func:ops.filter",
+        "func:ops.flip",
+        "func:ops.gray_scale",
+        "func:ops.resize",
+        "func:ops.rotate",
+        "module:PIL.Image",
+        "module:PIL.ImageFilter",
+        "module:ops",
+        "module:time.time",
+        "module:uuid",
+        "s3:UNKNOWN",
+        "unknown:unresolved_call"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    },
+    "ops.filter": {
+      "early_units": [
+        "external:image.filter",
+        "external:img.save",
+        "external:path_list.append",
+        "func:ops.filter",
+        "module:PIL.ImageFilter"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "ops.flip": {
+      "early_units": [
+        "external:image.transpose",
+        "external:img.save",
+        "external:path_list.append",
+        "func:ops.flip",
+        "module:PIL.Image"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "ops.gray_scale": {
+      "early_units": [
+        "external:image.convert",
+        "external:img.save",
+        "func:ops.gray_scale"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "ops.resize": {
+      "early_units": [
+        "external:image.save",
+        "external:image.thumbnail",
+        "func:ops.resize"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "ops.rotate": {
+      "early_units": [
+        "external:image.transpose",
+        "external:img.save",
+        "external:path_list.append",
+        "func:ops.rotate",
+        "module:PIL.Image"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    }
+  },
+  "resources": [
+    "file:UNKNOWN",
+    "s3:UNKNOWN"
+  ],
+  "source": "serverless-faas-workbench/aws/cpu-memory/image_processing",
+  "unknowns": [
+    {
+      "detail": "'/tmp/{}{}'.format",
+      "file": "serverless-faas-workbench/aws/cpu-memory/image_processing/lambda_function.py",
+      "line": 32,
+      "reason": "unresolved_call"
+    }
+  ],
+  "warnings": []
+}

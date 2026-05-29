@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="838" viewBox="0 0 1180 838">
+<style>text{font-family:Arial,sans-serif;font-size:12px}.title{font-size:20px;font-weight:700}.axis{fill:#475569}.label{fill:#0f172a}.value{font-weight:700}</style>
+<text class="title" x="24" y="34">Unknown Count by Unique Workload</text>
+<text class="axis" x="360" y="58">0</text>
+<text class="axis" x="1100" y="58">21</text>
+<text class="label" x="24" y="86">cpu-memory/model_serving/cnn_image_classification</text>
+<rect x="360" y="70" width="760" height="18" rx="3" fill="#e2e8f0"/>
+<rect x="360" y="70" width="760" height="18" rx="3" fill="#c2410c"/>
+<text class="value" x="1126" y="84">21</text>
+<text class="label" x="24" y="114">cpu-memory/model_serving/ml_lr_prediction</text>
+<rect x="360" y="98" width="760" height="18" rx="3" fill="#e2e8f0"/>
+<rect x="360" y="98" width="325" height="18" rx="3" fill="#c2410c"/>
+<text class="value" x="691" y="112">9</text>
+<text class="label" x="24" y="142">cpu-memory/feature_generation/feature_extractor</text>
+<rect x="360" y="126" width="760" height="18" rx="3" fill="#e2e8f0"/>
+<rect x="360" y="126" width="289" height="18" rx="3" fill="#c2410c"/>
+<text class="value" x="655" y="140">8</text>
+<text class="label" x="24" y="170">cpu-memory/model_training</text>
+<rect x="360" y="154" width="760" height="18" rx="3" fill="#e2e8f0"/>
+<rect x="360" y="154" width="253" height="18" rx="3" fill="#c2410c"/>
+<text class="value" x="619" y="168">7</text>
+<text class="label" x="24" y="198">cpu-memory/mapreduce/driver</text>
+<rect x="360" y="182" width="760" height="18" rx="3" fill="#e2e8f0"/>
+<rect x="360" y="182" width="253" height="18" rx="3" fill="#c2410c"/>
+<text class="value" x="619" y="196">7</text>
+<text class="label" x="24" y="226">cpu-memory/model_serving/ml_video_face_detection</text>
+<rect x="360" y="210" width="760" height="18" rx="3" fill="#e2e8f0"/>
+<rect x="360" y="210" width="217" height="18" rx="3" fill="#c2410c"/>
+<text class="value" x="583" y="224">6</text>
+<text class="label" x="24" y="254">cpu-memory/feature_generation/feature_reducer</text>
+<rect x="360" y="238" width="760" height="18" rx="3" fill="#e2e8f0"/>
+<rect x="360" y="238" width="217" height="18" rx="3" fill="#c2410c"/>
+<text class="value" x="583" y="252">6</text>
+<text class="label" x="24" y="282">cpu-memory/mapreduce/reducer</text>
+<rect x="360" y="266" width="760" height="18" rx="3" fill="#e2e8f0"/>
+<rect x="360" y="266" width="180" height="18" rx="3" fill="#c2410c"/>
+<text class="value" x="546" y="280">5</text>
+<text class="label" x="24" y="310">cpu-memory/mapreduce/mapper</text>
+<rect x="360" y="294" width="760" height="18" rx="3" fill="#e2e8f0"/>
+<rect x="360" y="294" width="180" height="18" rx="3" fill="#c2410c"/>
+<text class="value" x="546" y="308">5</text>
+<text class="label" x="24" y="338">network/json_dumps_loads</text>
+<rect x="360" y="322" width="760" height="18" rx="3" fill="#e2e8f0"/>
+<rect x="360" y="322" width="72" height="18" rx="3" fill="#c2410c"/>
+<text class="value" x="438" y="336">2</text>
+<text class="label" x="24" y="366">disk/dd</text>
+<rect x="360" y="350" width="760" height="18" rx="3" fill="#e2e8f0"/>
+<rect x="360" y="350" width="72" height="18" rx="3" fill="#c2410c"/>
+<text class="value" x="438" y="364">2</text>
+<text class="label" x="24" y="394">cpu-memory/video_processing</text>
+<rect x="360" y="378" width="760" height="18" rx="3" fill="#e2e8f0"/>
+<rect x="360" y="378" width="72" height="18" rx="3" fill="#c2410c"/>
+<text class="value" x="438" y="392">2</text>
+<text class="label" x="24" y="422">cpu-memory/pyaes</text>
+<rect x="360" y="406" width="760" height="18" rx="3" fill="#e2e8f0"/>
+<rect x="360" y="406" width="72" height="18" rx="3" fill="#c2410c"/>
+<text class="value" x="438" y="420">2</text>
+<text class="label" x="24" y="450">cpu-memory/image_processing</text>
+<rect x="360" y="434" width="760" height="18" rx="3" fill="#e2e8f0"/>
+<rect x="360" y="434" width="72" height="18" rx="3" fill="#c2410c"/>
+<text class="value" x="438" y="448">2</text>
+<text class="label" x="24" y="478">cpu-memory/feature_generation/orchestrator</text>
+<rect x="360" y="462" width="760" height="18" rx="3" fill="#e2e8f0"/>
+<rect x="360" y="462" width="72" height="18" rx="3" fill="#c2410c"/>
+<text class="value" x="438" y="476">2</text>
+<text class="label" x="24" y="506">cpu-memory/feature_generation/get_job_status</text>
+<rect x="360" y="490" width="760" height="18" rx="3" fill="#e2e8f0"/>
+<rect x="360" y="490" width="72" height="18" rx="3" fill="#c2410c"/>
+<text class="value" x="438" y="504">2</text>
+<text class="label" x="24" y="534">cpu-memory/chameleon</text>
+<rect x="360" y="518" width="760" height="18" rx="3" fill="#e2e8f0"/>
+<rect x="360" y="518" width="72" height="18" rx="3" fill="#c2410c"/>
+<text class="value" x="438" y="532">2</text>
+<text class="label" x="24" y="562">network/object_storage_download_upload</text>
+<rect x="360" y="546" width="760" height="18" rx="3" fill="#e2e8f0"/>
+<rect x="360" y="546" width="0" height="18" rx="3" fill="#c2410c"/>
+<text class="value" x="366" y="560">0</text>
+<text class="label" x="24" y="590">network/iPerf3</text>
+<rect x="360" y="574" width="760" height="18" rx="3" fill="#e2e8f0"/>
+<rect x="360" y="574" width="0" height="18" rx="3" fill="#c2410c"/>
+<text class="value" x="366" y="588">0</text>
+<text class="label" x="24" y="618">disk/sequential_disk_io</text>
+<rect x="360" y="602" width="760" height="18" rx="3" fill="#e2e8f0"/>
+<rect x="360" y="602" width="0" height="18" rx="3" fill="#c2410c"/>
+<text class="value" x="366" y="616">0</text>
+<text class="label" x="24" y="646">disk/random_disk_io</text>
+<rect x="360" y="630" width="760" height="18" rx="3" fill="#e2e8f0"/>
+<rect x="360" y="630" width="0" height="18" rx="3" fill="#c2410c"/>
+<text class="value" x="366" y="644">0</text>
+<text class="label" x="24" y="674">disk/gzip_compression</text>
+<rect x="360" y="658" width="760" height="18" rx="3" fill="#e2e8f0"/>
+<rect x="360" y="658" width="0" height="18" rx="3" fill="#c2410c"/>
+<text class="value" x="366" y="672">0</text>
+<text class="label" x="24" y="702">cpu-memory/model_serving/rnn_generate_character_level</text>
+<rect x="360" y="686" width="760" height="18" rx="3" fill="#e2e8f0"/>
+<rect x="360" y="686" width="0" height="18" rx="3" fill="#c2410c"/>
+<text class="value" x="366" y="700">0</text>
+<text class="label" x="24" y="730">cpu-memory/matmul</text>
+<rect x="360" y="714" width="760" height="18" rx="3" fill="#e2e8f0"/>
+<rect x="360" y="714" width="0" height="18" rx="3" fill="#c2410c"/>
+<text class="value" x="366" y="728">0</text>
+<text class="label" x="24" y="758">cpu-memory/linpack</text>
+<rect x="360" y="742" width="760" height="18" rx="3" fill="#e2e8f0"/>
+<rect x="360" y="742" width="0" height="18" rx="3" fill="#c2410c"/>
+<text class="value" x="366" y="756">0</text>
+<text class="label" x="24" y="786">cpu-memory/float_operation</text>
+<rect x="360" y="770" width="760" height="18" rx="3" fill="#e2e8f0"/>
+<rect x="360" y="770" width="0" height="18" rx="3" fill="#c2410c"/>
+<text class="value" x="366" y="784">0</text>
+</svg>

@@ -1,0 +1,7 @@
+error,handler_reported_ms,import_ms,legacy_fresh_cold_ms,mode,post_snapshot_invoke_ms,prewarm_attempted,prewarm_bytes_read,prewarm_failed,prewarm_file_hits,prewarm_file_misses,prewarm_ms,prewarm_s3_hits,prewarm_s3_misses,prewarm_skipped,prewarm_succeeded,setup_ms,status,success_count,success_rate,trial_count,workload
+,,265.776239,586.721796,baseline_ready,320.945556,0.0,0.0,0.0,0.0,0.0,0.00308,0.0,0.0,19.0,0.0,0.018427,ok,1,1.0,1,fn_py_face_detection
+,,252.662721,381.709556,static_data_prewarm,129.046835,2.0,1216652.0,0.0,0.0,0.0,212.773409,2.0,0.0,1.0,2.0,0.017509,ok,1,1.0,1,fn_py_face_detection
+,,254.08401,375.541576,static_full_prewarm,121.457566,20.0,1216652.0,12.0,0.0,0.0,212.559981,2.0,0.0,2.0,8.0,0.01871,ok,1,1.0,1,fn_py_face_detection
+,,245.058697,25255.070581,baseline_ready,25010.011884,0.0,0.0,0.0,0.0,0.0,0.001813,0.0,0.0,27.0,0.0,0.0177,ok,1,1.0,1,fn_py_video_processing
+,,252.706461,24060.594163,static_data_prewarm,23807.887702,1.0,10498677.0,0.0,0.0,0.0,201.630357,1.0,0.0,1.0,1.0,0.017694,ok,1,1.0,1,fn_py_video_processing
+,,251.028562,23848.638538,static_full_prewarm,23597.609976,27.0,10498677.0,20.0,0.0,0.0,209.66043,1.0,0.0,2.0,7.0,0.017678,ok,1,1.0,1,fn_py_video_processing

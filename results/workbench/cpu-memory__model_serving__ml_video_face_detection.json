@@ -1,0 +1,205 @@
+{
+  "call_graph": {
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py:17:12": [
+      "cv2.VideoCapture"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py:19:12": [
+      "int"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py:19:16": [
+      "video.get"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py:20:13": [
+      "int"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py:20:17": [
+      "video.get"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py:22:13": [
+      "cv2.VideoWriter_fourcc"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py:23:10": [
+      "cv2.VideoWriter"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py:25:19": [
+      "cv2.CascadeClassifier"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py:27:12": [
+      "time.time"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py:28:10": [
+      "video.isOpened"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py:29:21": [
+      "video.read"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py:32:25": [
+      "cv2.cvtColor"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py:34:20": [
+      "face_cascade.detectMultiScale"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py:35:12": [
+      "print"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py:35:44": [
+      "len"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py:38:16": [
+      "cv2.rectangle"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py:39:12": [
+      "out.write"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py:45:4": [
+      "video.release"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py:46:4": [
+      "out.release"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py:59:38": [
+      "uuid.uuid4"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py:60:4": [
+      "boto3.s3.Client.download_file"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py:62:37": [
+      "uuid.uuid4"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py:63:4": [
+      "boto3.s3.Client.download_file"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py:65:27": [
+      "lambda_function.video_processing"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py:67:4": [
+      "boto3.s3.Client.upload_file"
+    ]
+  },
+  "early_units": [
+    "external:boto3.s3.Client.download_file",
+    "external:boto3.s3.Client.upload_file",
+    "external:cv2.CascadeClassifier",
+    "external:cv2.VideoCapture",
+    "external:cv2.VideoWriter",
+    "external:cv2.VideoWriter_fourcc",
+    "external:cv2.cvtColor",
+    "external:cv2.rectangle",
+    "external:face_cascade.detectMultiScale",
+    "external:int",
+    "external:len",
+    "external:out.release",
+    "external:out.write",
+    "external:print",
+    "external:time.time",
+    "external:uuid.uuid4",
+    "external:video.get",
+    "external:video.isOpened",
+    "external:video.read",
+    "external:video.release",
+    "func:lambda_function.lambda_handler",
+    "func:lambda_function.video_processing",
+    "module:cv2",
+    "module:time.time",
+    "module:uuid",
+    "s3:UNKNOWN",
+    "unknown:unresolved_call",
+    "unknown:unsupported_unpack"
+  ],
+  "entry": "lambda_function.lambda_handler",
+  "function_summaries": {
+    "lambda_function.lambda_handler": {
+      "early_units": [
+        "external:boto3.s3.Client.download_file",
+        "external:boto3.s3.Client.upload_file",
+        "external:cv2.CascadeClassifier",
+        "external:cv2.VideoCapture",
+        "external:cv2.VideoWriter",
+        "external:cv2.VideoWriter_fourcc",
+        "external:cv2.cvtColor",
+        "external:cv2.rectangle",
+        "external:face_cascade.detectMultiScale",
+        "external:int",
+        "external:len",
+        "external:out.release",
+        "external:out.write",
+        "external:print",
+        "external:time.time",
+        "external:uuid.uuid4",
+        "external:video.get",
+        "external:video.isOpened",
+        "external:video.read",
+        "external:video.release",
+        "func:lambda_function.lambda_handler",
+        "func:lambda_function.video_processing",
+        "module:cv2",
+        "module:time.time",
+        "module:uuid",
+        "s3:UNKNOWN",
+        "unknown:unresolved_call",
+        "unknown:unsupported_unpack"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    },
+    "lambda_function.video_processing": {
+      "early_units": [
+        "external:cv2.CascadeClassifier",
+        "external:cv2.VideoCapture",
+        "external:cv2.VideoWriter",
+        "external:cv2.VideoWriter_fourcc",
+        "external:cv2.cvtColor",
+        "external:cv2.rectangle",
+        "external:face_cascade.detectMultiScale",
+        "external:int",
+        "external:len",
+        "external:out.release",
+        "external:out.write",
+        "external:print",
+        "external:time.time",
+        "external:video.get",
+        "external:video.isOpened",
+        "external:video.read",
+        "external:video.release",
+        "func:lambda_function.video_processing",
+        "module:cv2",
+        "module:time.time",
+        "unknown:unresolved_call",
+        "unknown:unsupported_unpack"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    }
+  },
+  "resources": [
+    "s3:UNKNOWN"
+  ],
+  "source": "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection",
+  "unknowns": [
+    {
+      "detail": "'Found {0} faces!'.format",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py",
+      "line": 35,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "loop target unpacking is unsupported",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py",
+      "line": 37,
+      "reason": "unsupported_unpack"
+    },
+    {
+      "detail": "'{}{}'.format",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py",
+      "line": 59,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "'{}{}'.format",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_serving/ml_video_face_detection/lambda_function.py",
+      "line": 62,
+      "reason": "unresolved_call"
+    }
+  ],
+  "warnings": []
+}

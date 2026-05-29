@@ -1,0 +1,9 @@
+benchmark: output_boundary.py
+entry: output_boundary.handler
+expected:
+  early_units:
+    - func:output_boundary.handler
+    - func:output_boundary.load
+    - external:builtins.open
+    - file:early.txt
+    - external:send_output

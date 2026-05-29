@@ -1,0 +1,8 @@
+benchmark: loop_call.py
+entry: loop_call.handler
+expected:
+  early_units:
+    - func:loop_call.handler
+    - func:loop_call.step
+    - external:builtins.open
+    - file:step.txt

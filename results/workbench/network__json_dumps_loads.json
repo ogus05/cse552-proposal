@@ -1,0 +1,69 @@
+{
+  "call_graph": {
+    "serverless-faas-workbench/aws/network/json_dumps_loads/lambda_function.py:10:8": [
+      "urllib.request.urlopen"
+    ],
+    "serverless-faas-workbench/aws/network/json_dumps_loads/lambda_function.py:11:11": [
+      "f.read"
+    ],
+    "serverless-faas-workbench/aws/network/json_dumps_loads/lambda_function.py:14:12": [
+      "time.time"
+    ],
+    "serverless-faas-workbench/aws/network/json_dumps_loads/lambda_function.py:15:16": [
+      "json.loads"
+    ],
+    "serverless-faas-workbench/aws/network/json_dumps_loads/lambda_function.py:16:15": [
+      "json.dumps"
+    ],
+    "serverless-faas-workbench/aws/network/json_dumps_loads/lambda_function.py:19:4": [
+      "print"
+    ],
+    "serverless-faas-workbench/aws/network/json_dumps_loads/lambda_function.py:9:12": [
+      "time.time"
+    ]
+  },
+  "early_units": [
+    "external:f.read",
+    "external:json.dumps",
+    "external:json.loads",
+    "external:print",
+    "external:time.time",
+    "external:urllib.request.urlopen",
+    "func:lambda_function.lambda_handler",
+    "module:json",
+    "module:time.time",
+    "module:urllib.request.urlopen",
+    "unknown:unresolved_call"
+  ],
+  "entry": "lambda_function.lambda_handler",
+  "function_summaries": {
+    "lambda_function.lambda_handler": {
+      "early_units": [
+        "external:f.read",
+        "external:json.dumps",
+        "external:json.loads",
+        "external:print",
+        "external:time.time",
+        "external:urllib.request.urlopen",
+        "func:lambda_function.lambda_handler",
+        "module:json",
+        "module:time.time",
+        "module:urllib.request.urlopen",
+        "unknown:unresolved_call"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    }
+  },
+  "resources": [],
+  "source": "serverless-faas-workbench/aws/network/json_dumps_loads",
+  "unknowns": [
+    {
+      "detail": "f.read().decode",
+      "file": "serverless-faas-workbench/aws/network/json_dumps_loads/lambda_function.py",
+      "line": 11,
+      "reason": "unresolved_call"
+    }
+  ],
+  "warnings": []
+}

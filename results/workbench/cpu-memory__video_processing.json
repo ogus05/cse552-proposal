@@ -1,0 +1,159 @@
+{
+  "call_graph": {
+    "serverless-faas-workbench/aws/cpu-memory/video_processing/lambda_function.py:17:12": [
+      "cv2.VideoCapture"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/video_processing/lambda_function.py:19:12": [
+      "int"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/video_processing/lambda_function.py:19:16": [
+      "video.get"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/video_processing/lambda_function.py:20:13": [
+      "int"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/video_processing/lambda_function.py:20:17": [
+      "video.get"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/video_processing/lambda_function.py:22:13": [
+      "cv2.VideoWriter_fourcc"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/video_processing/lambda_function.py:23:10": [
+      "cv2.VideoWriter"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/video_processing/lambda_function.py:25:12": [
+      "time.time"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/video_processing/lambda_function.py:26:10": [
+      "video.isOpened"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/video_processing/lambda_function.py:27:21": [
+      "video.read"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/video_processing/lambda_function.py:30:25": [
+      "cv2.cvtColor"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/video_processing/lambda_function.py:32:12": [
+      "cv2.imwrite"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/video_processing/lambda_function.py:33:25": [
+      "cv2.imread"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/video_processing/lambda_function.py:34:12": [
+      "out.write"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/video_processing/lambda_function.py:40:4": [
+      "video.release"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/video_processing/lambda_function.py:41:4": [
+      "out.release"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/video_processing/lambda_function.py:50:38": [
+      "uuid.uuid4"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/video_processing/lambda_function.py:52:4": [
+      "boto3.s3.Client.download_file"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/video_processing/lambda_function.py:54:27": [
+      "lambda_function.video_processing"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/video_processing/lambda_function.py:56:4": [
+      "boto3.s3.Client.upload_file"
+    ]
+  },
+  "early_units": [
+    "external:boto3.s3.Client.download_file",
+    "external:boto3.s3.Client.upload_file",
+    "external:cv2.VideoCapture",
+    "external:cv2.VideoWriter",
+    "external:cv2.VideoWriter_fourcc",
+    "external:cv2.cvtColor",
+    "external:cv2.imread",
+    "external:cv2.imwrite",
+    "external:int",
+    "external:out.release",
+    "external:out.write",
+    "external:time.time",
+    "external:uuid.uuid4",
+    "external:video.get",
+    "external:video.isOpened",
+    "external:video.read",
+    "external:video.release",
+    "func:lambda_function.lambda_handler",
+    "func:lambda_function.video_processing",
+    "module:cv2",
+    "module:time.time",
+    "module:uuid",
+    "s3:UNKNOWN",
+    "unknown:unresolved_call"
+  ],
+  "entry": "lambda_function.lambda_handler",
+  "function_summaries": {
+    "lambda_function.lambda_handler": {
+      "early_units": [
+        "external:boto3.s3.Client.download_file",
+        "external:boto3.s3.Client.upload_file",
+        "external:cv2.VideoCapture",
+        "external:cv2.VideoWriter",
+        "external:cv2.VideoWriter_fourcc",
+        "external:cv2.cvtColor",
+        "external:cv2.imread",
+        "external:cv2.imwrite",
+        "external:int",
+        "external:out.release",
+        "external:out.write",
+        "external:time.time",
+        "external:uuid.uuid4",
+        "external:video.get",
+        "external:video.isOpened",
+        "external:video.read",
+        "external:video.release",
+        "func:lambda_function.lambda_handler",
+        "func:lambda_function.video_processing",
+        "module:cv2",
+        "module:time.time",
+        "module:uuid",
+        "s3:UNKNOWN",
+        "unknown:unresolved_call"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    },
+    "lambda_function.video_processing": {
+      "early_units": [
+        "external:cv2.VideoCapture",
+        "external:cv2.VideoWriter",
+        "external:cv2.VideoWriter_fourcc",
+        "external:cv2.cvtColor",
+        "external:cv2.imread",
+        "external:cv2.imwrite",
+        "external:int",
+        "external:out.release",
+        "external:out.write",
+        "external:time.time",
+        "external:video.get",
+        "external:video.isOpened",
+        "external:video.read",
+        "external:video.release",
+        "func:lambda_function.video_processing",
+        "module:cv2",
+        "module:time.time"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    }
+  },
+  "resources": [
+    "s3:UNKNOWN"
+  ],
+  "source": "serverless-faas-workbench/aws/cpu-memory/video_processing",
+  "unknowns": [
+    {
+      "detail": "'{}{}'.format",
+      "file": "serverless-faas-workbench/aws/cpu-memory/video_processing/lambda_function.py",
+      "line": 50,
+      "reason": "unresolved_call"
+    }
+  ],
+  "warnings": []
+}

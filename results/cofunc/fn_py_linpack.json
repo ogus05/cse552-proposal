@@ -1,0 +1,71 @@
+{
+  "call_graph": {
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_linpack/execute.py:10:8": [
+      "A.sum"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_linpack/execute.py:13:8": [
+      "numpy.matrix"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_linpack/execute.py:14:15": [
+      "B.reshape"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_linpack/execute.py:14:8": [
+      "numpy.matrix"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_linpack/execute.py:17:8": [
+      "numpy.linalg.solve"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_linpack/execute.py:21:8": [
+      "int"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_linpack/execute.py:22:13": [
+      "execute.linpack"
+    ]
+  },
+  "early_units": [
+    "external:A.sum",
+    "external:B.reshape",
+    "external:int",
+    "external:numpy.linalg.solve",
+    "external:numpy.matrix",
+    "func:execute.linpack",
+    "func:execute.main",
+    "module:numpy.linalg",
+    "module:numpy.matrix"
+  ],
+  "entry": "execute.main",
+  "function_summaries": {
+    "execute.linpack": {
+      "early_units": [
+        "external:A.sum",
+        "external:B.reshape",
+        "external:numpy.linalg.solve",
+        "external:numpy.matrix",
+        "func:execute.linpack",
+        "module:numpy.linalg",
+        "module:numpy.matrix"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "execute.main": {
+      "early_units": [
+        "external:A.sum",
+        "external:B.reshape",
+        "external:int",
+        "external:numpy.linalg.solve",
+        "external:numpy.matrix",
+        "func:execute.linpack",
+        "func:execute.main",
+        "module:numpy.linalg",
+        "module:numpy.matrix"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    }
+  },
+  "resources": [],
+  "source": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_linpack",
+  "unknowns": [],
+  "warnings": []
+}

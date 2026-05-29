@@ -1,0 +1,84 @@
+{
+  "call_graph": {
+    "serverless-faas-workbench/aws/cpu-memory/pyaes/lambda_function.py:16:14": [
+      "lambda_function.generate"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/pyaes/lambda_function.py:21:12": [
+      "time.time"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/pyaes/lambda_function.py:22:17": [
+      "range"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/pyaes/lambda_function.py:23:14": [
+      "pyaes.AESModeOfOperationCTR"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/pyaes/lambda_function.py:24:21": [
+      "aes.encrypt"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/pyaes/lambda_function.py:25:8": [
+      "print"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/pyaes/lambda_function.py:27:14": [
+      "pyaes.AESModeOfOperationCTR"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/pyaes/lambda_function.py:28:20": [
+      "aes.decrypt"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/pyaes/lambda_function.py:29:8": [
+      "print"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/pyaes/lambda_function.py:9:11": []
+  },
+  "early_units": [
+    "external:aes.decrypt",
+    "external:aes.encrypt",
+    "external:print",
+    "external:pyaes.AESModeOfOperationCTR",
+    "external:range",
+    "external:time.time",
+    "func:lambda_function.generate",
+    "func:lambda_function.lambda_handler",
+    "module:pyaes",
+    "module:time.time",
+    "unknown:unresolved_call"
+  ],
+  "entry": "lambda_function.lambda_handler",
+  "function_summaries": {
+    "lambda_function.generate": {
+      "early_units": [
+        "func:lambda_function.generate",
+        "unknown:unresolved_call"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "lambda_function.lambda_handler": {
+      "early_units": [
+        "external:aes.decrypt",
+        "external:aes.encrypt",
+        "external:print",
+        "external:pyaes.AESModeOfOperationCTR",
+        "external:range",
+        "external:time.time",
+        "func:lambda_function.generate",
+        "func:lambda_function.lambda_handler",
+        "module:pyaes",
+        "module:time.time",
+        "unknown:unresolved_call"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    }
+  },
+  "resources": [],
+  "source": "serverless-faas-workbench/aws/cpu-memory/pyaes",
+  "unknowns": [
+    {
+      "detail": "''.join",
+      "file": "serverless-faas-workbench/aws/cpu-memory/pyaes/lambda_function.py",
+      "line": 9,
+      "reason": "unresolved_call"
+    }
+  ],
+  "warnings": []
+}

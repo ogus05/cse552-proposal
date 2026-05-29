@@ -1,0 +1,10 @@
+benchmark: helper_return_not_output.py
+entry: helper_return_not_output.handler
+expected:
+  early_units:
+    - func:helper_return_not_output.handler
+    - func:helper_return_not_output.helper
+    - func:helper_return_not_output.late
+    - external:builtins.open
+    - file:helper.txt
+    - file:late.txt

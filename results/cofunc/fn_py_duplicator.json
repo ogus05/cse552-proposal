@@ -1,0 +1,42 @@
+{
+  "call_graph": {
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_duplicator/execute.py:14:16": [
+      "boto3.client"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_duplicator/execute.py:21:4": [
+      "boto3.s3.Client.download_file"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_duplicator/execute.py:23:4": [
+      "boto3.s3.Client.upload_file"
+    ]
+  },
+  "early_units": [
+    "external:boto3.client",
+    "external:boto3.s3.Client.download_file",
+    "external:boto3.s3.Client.upload_file",
+    "func:execute.handler",
+    "module:boto3",
+    "s3:UNKNOWN"
+  ],
+  "entry": "execute.handler",
+  "function_summaries": {
+    "execute.handler": {
+      "early_units": [
+        "external:boto3.client",
+        "external:boto3.s3.Client.download_file",
+        "external:boto3.s3.Client.upload_file",
+        "func:execute.handler",
+        "module:boto3",
+        "s3:UNKNOWN"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    }
+  },
+  "resources": [
+    "s3:UNKNOWN"
+  ],
+  "source": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_duplicator",
+  "unknowns": [],
+  "warnings": []
+}

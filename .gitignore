@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+earlyws.egg-info/
+results/*.json
+!results/.gitkeep
+/firecracker/
+/firecracker_eval/work/
+/firecracker_eval/uffd_handler/target/
+!/firecracker_eval/work/.gitkeep
+/results/firecracker_*.json
+/results/firecracker_*.md

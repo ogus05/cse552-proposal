@@ -1,0 +1,109 @@
+{
+  "call_graph": {
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/orchestrator/lambda_function.py:11:4": [
+      "lambda_client.invoke"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/orchestrator/lambda_function.py:14:16": [
+      "json.dumps"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/orchestrator/lambda_function.py:25:15": [
+      "s3.Bucket"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/orchestrator/lambda_function.py:26:8": [
+      "all_keys.append"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/orchestrator/lambda_function.py:27:32": [
+      "str"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/orchestrator/lambda_function.py:27:36": [
+      "len"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/orchestrator/lambda_function.py:27:4": [
+      "print"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/orchestrator/lambda_function.py:28:22": [
+      "str"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/orchestrator/lambda_function.py:28:4": [
+      "print"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/orchestrator/lambda_function.py:30:11": [
+      "multiprocessing.dummy.Pool"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/orchestrator/lambda_function.py:30:22": [
+      "len"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/orchestrator/lambda_function.py:31:13": [
+      "functools.partial"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/orchestrator/lambda_function.py:31:4": [
+      "pool.map"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/orchestrator/lambda_function.py:32:4": [
+      "pool.close"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/orchestrator/lambda_function.py:33:4": [
+      "pool.join"
+    ]
+  },
+  "early_units": [
+    "external:all_keys.append",
+    "external:functools.partial",
+    "external:len",
+    "external:multiprocessing.dummy.Pool",
+    "external:pool.close",
+    "external:pool.join",
+    "external:pool.map",
+    "external:print",
+    "external:s3.Bucket",
+    "external:str",
+    "func:lambda_function.lambda_handler",
+    "module:functools.partial",
+    "module:multiprocessing.dummy.Pool",
+    "unknown:unresolved_call"
+  ],
+  "entry": "lambda_function.lambda_handler",
+  "function_summaries": {
+    "lambda_function.invoke_lambda": {
+      "early_units": [
+        "external:json.dumps",
+        "external:lambda_client.invoke",
+        "func:lambda_function.invoke_lambda",
+        "module:json"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "lambda_function.lambda_handler": {
+      "early_units": [
+        "external:all_keys.append",
+        "external:functools.partial",
+        "external:len",
+        "external:multiprocessing.dummy.Pool",
+        "external:pool.close",
+        "external:pool.join",
+        "external:pool.map",
+        "external:print",
+        "external:s3.Bucket",
+        "external:str",
+        "func:lambda_function.lambda_handler",
+        "module:functools.partial",
+        "module:multiprocessing.dummy.Pool",
+        "unknown:unresolved_call"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    }
+  },
+  "resources": [],
+  "source": "serverless-faas-workbench/aws/cpu-memory/feature_generation/orchestrator",
+  "unknowns": [
+    {
+      "detail": "s3.Bucket(bucket).objects.all",
+      "file": "serverless-faas-workbench/aws/cpu-memory/feature_generation/orchestrator/lambda_function.py",
+      "line": 25,
+      "reason": "unresolved_call"
+    }
+  ],
+  "warnings": []
+}

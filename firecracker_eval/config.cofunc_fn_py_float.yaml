@@ -1,0 +1,57 @@
+firecracker:
+  source_dir: ./firecracker
+  binary_path: null
+  jailer_path: null
+  api_socket_dir: /tmp/earlyws_fc_sockets
+  log_level: Info
+  use_jailer: false
+  enable_pci: false
+vm:
+  kernel_image_path: ./firecracker_eval/work/vmlinux
+  rootfs_path: ./firecracker_eval/work/rootfs.ext4
+  vcpu_count: 1
+  mem_size_mib: 256
+  boot_args: console=ttyS0 reboot=k panic=1 pci=off ip=172.16.0.2::172.16.0.1:255.255.255.252::eth0:off
+network:
+  enabled: true
+  tap_name: tap0
+  host_ip: 172.16.0.1
+  guest_ip: 172.16.0.2
+  mask_short: /30
+  guest_port: 8080
+app:
+  guest_app_root: /srv/app
+  guest_earlyws_root: /srv/earlyws
+  handler: execute.main
+  invoke_event:
+    n: 100000
+    metadata: null
+  timeout_sec: 240
+analysis:
+  source: /home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_float
+  entry: execute.main
+  stubs: stubs.yaml
+  analysis_json: results/cofunc/fn_py_float.json
+  manifest_json: results/cofunc_fn_py_float_manifest.json
+snapshots:
+  base_dir: ./firecracker_eval/work/snapshots_cofunc_fn_py_float
+page_preload:
+  enabled: true
+  modes:
+  - static_page_prewarm
+  uffd_modes:
+  - static_uffd_page_prewarm
+  uffd_handler_binary: ./firecracker_eval/uffd_handler/target/release/earlyws-uffd-handler
+  max_pages: null
+trials:
+  count: 3
+  modes:
+  - baseline_ready
+  - static_prewarm
+  - static_page_prewarm
+  - static_uffd_page_prewarm
+metrics:
+  collect_proc_faults: true
+  collect_latency: true
+  result_json: results/firecracker_cofunc_fn_py_float_summary.json
+  result_md: results/firecracker_cofunc_fn_py_float_summary.md

@@ -1,0 +1,11 @@
+benchmark: storage_proxy_stub
+entry: app.handler
+expected:
+  early_units:
+    - func:app.handler
+    - module:boto3
+    - external:boto3.client
+    - external:boto3.s3.Client.get_object
+    - s3:inputs/request.json
+    - external:boto3.s3.Client.put_object
+    - s3:outputs/response.json

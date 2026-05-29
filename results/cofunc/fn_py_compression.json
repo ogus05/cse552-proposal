@@ -1,0 +1,239 @@
+{
+  "call_graph": {
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py:15:29": [
+      "os.walk"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py:17:20": [
+      "os.path.getsize"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py:17:36": [
+      "os.path.join"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py:23:19": [
+      "event.get"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py:24:20": [
+      "event.get"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py:25:10": [
+      "event.get"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py:26:20": [],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py:26:45": [
+      "uuid.uuid4"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py:27:4": [
+      "os.makedirs"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py:29:24": [
+      "datetime.datetime.now"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py:30:4": [
+      "cofunc.storage.Client.download_directory"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py:31:23": [
+      "datetime.datetime.now"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py:32:11": [
+      "execute.parse_directory"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py:34:21": [
+      "datetime.datetime.now"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py:35:24": [
+      "os.path.join"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py:35:4": [
+      "shutil.make_archive"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py:36:19": [
+      "datetime.datetime.now"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py:38:22": [
+      "datetime.datetime.now"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py:39:19": [],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py:40:19": [
+      "os.path.getsize"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py:40:35": [
+      "os.path.join"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py:41:15": [
+      "cofunc.storage.Client.upload"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py:41:58": [
+      "os.path.join"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py:42:21": [],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/prepare.py:27:29": [
+      "os.walk"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/prepare.py:28:17": [
+      "os.path.relpath"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/prepare.py:31:23": [
+      "os.path.join"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/prepare.py:32:12": [
+      "upload_func"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/prepare.py:36:15": [
+      "os.listdir"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/prepare.py:37:31": [
+      "os.path.join"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/prepare.py:37:8": [
+      "prepare.upload_files"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/prepare.py:41:4": [
+      "boto3.s3.Client.upload_file"
+    ]
+  },
+  "early_units": [
+    "external:cofunc.storage.Client.download_directory",
+    "external:cofunc.storage.Client.upload",
+    "external:datetime.datetime.now",
+    "external:event.get",
+    "external:os.makedirs",
+    "external:os.path.getsize",
+    "external:os.path.join",
+    "external:os.walk",
+    "external:shutil.make_archive",
+    "external:uuid.uuid4",
+    "func:execute.handler",
+    "func:execute.parse_directory",
+    "module:os",
+    "module:shutil",
+    "module:uuid",
+    "s3:UNKNOWN",
+    "unknown:unresolved_call",
+    "unknown:unsupported_unpack"
+  ],
+  "entry": "execute.handler",
+  "function_summaries": {
+    "execute.handler": {
+      "early_units": [
+        "external:cofunc.storage.Client.download_directory",
+        "external:cofunc.storage.Client.upload",
+        "external:datetime.datetime.now",
+        "external:event.get",
+        "external:os.makedirs",
+        "external:os.path.getsize",
+        "external:os.path.join",
+        "external:os.walk",
+        "external:shutil.make_archive",
+        "external:uuid.uuid4",
+        "func:execute.handler",
+        "func:execute.parse_directory",
+        "module:os",
+        "module:shutil",
+        "module:uuid",
+        "s3:UNKNOWN",
+        "unknown:unresolved_call",
+        "unknown:unsupported_unpack"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    },
+    "execute.parse_directory": {
+      "early_units": [
+        "external:os.path.getsize",
+        "external:os.path.join",
+        "external:os.walk",
+        "func:execute.parse_directory",
+        "module:os",
+        "unknown:unsupported_unpack"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "prepare.generate_input": {
+      "early_units": [
+        "external:os.listdir",
+        "external:os.path.join",
+        "external:os.path.relpath",
+        "external:os.walk",
+        "external:upload_func",
+        "func:prepare.generate_input",
+        "func:prepare.upload_files",
+        "module:os",
+        "unknown:unsupported_unpack"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "prepare.minio_upload_func": {
+      "early_units": [
+        "external:boto3.s3.Client.upload_file",
+        "func:prepare.minio_upload_func",
+        "s3:UNKNOWN"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    },
+    "prepare.upload_files": {
+      "early_units": [
+        "external:os.path.join",
+        "external:os.path.relpath",
+        "external:os.walk",
+        "external:upload_func",
+        "func:prepare.upload_files",
+        "module:os",
+        "unknown:unsupported_unpack"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    }
+  },
+  "resources": [
+    "s3:UNKNOWN"
+  ],
+  "source": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression",
+  "unknowns": [
+    {
+      "detail": "loop target unpacking is unsupported",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py",
+      "line": 15,
+      "reason": "unsupported_unpack"
+    },
+    {
+      "detail": "event.get('bucket').get",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py",
+      "line": 23,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "event.get('bucket').get",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py",
+      "line": 24,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "event.get('object').get",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py",
+      "line": 25,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "'/tmp/{}-{}'.format",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py",
+      "line": 26,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "'{}.zip'.format",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/execute.py",
+      "line": 39,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "loop target unpacking is unsupported",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_compression/prepare.py",
+      "line": 27,
+      "reason": "unsupported_unpack"
+    }
+  ],
+  "warnings": []
+}

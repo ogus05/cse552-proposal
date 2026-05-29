@@ -1,0 +1,11 @@
+workload,status,static_modules,module_files_read,module_files_skipped,page_records,predicted_pages,predicted_bytes,excluded_units,unknown_units,error
+fn_py_chameleon,ok,4,95,19,95,553,1861726,0,1,
+fn_py_compression,ok,7,183,28,183,1245,4361921,0,3,
+fn_py_duplicator,ok,31,288,25,288,1676,5709843,1,1,
+fn_py_face_detection,ok,34,386,70,386,4868,18374962,1,3,
+fn_py_gzip,ok,4,4,2,5,32790,134285454,0,0,
+fn_py_image_processing,ok,36,299,26,299,2559,9250775,1,3,
+fn_py_json,ok,5,47,14,47,360,1279445,0,1,
+fn_py_pyaes,ok,2,11,5,11,49,156444,0,1,
+fn_py_thumbnailer,ok,6,192,28,192,2103,7830283,0,3,
+fn_py_video_processing,ok,34,386,70,386,4867,18375508,1,3,

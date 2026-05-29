@@ -1,0 +1,85 @@
+{
+  "call_graph": {
+    "serverless-faas-workbench/aws/cpu-memory/linpack/lambda_function.py:11:8": [
+      "A.sum"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/linpack/lambda_function.py:14:8": [
+      "numpy.matrix"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/linpack/lambda_function.py:15:15": [
+      "B.reshape"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/linpack/lambda_function.py:15:8": [
+      "numpy.matrix"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/linpack/lambda_function.py:18:12": [
+      "time.time"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/linpack/lambda_function.py:19:8": [
+      "numpy.linalg.solve"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/linpack/lambda_function.py:33:8": [
+      "int"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/linpack/lambda_function.py:34:13": [
+      "lambda_function.linpack"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/linpack/lambda_function.py:35:4": [
+      "print"
+    ]
+  },
+  "early_units": [
+    "external:A.sum",
+    "external:B.reshape",
+    "external:int",
+    "external:numpy.linalg.solve",
+    "external:numpy.matrix",
+    "external:print",
+    "external:time.time",
+    "func:lambda_function.lambda_handler",
+    "func:lambda_function.linpack",
+    "module:numpy.linalg",
+    "module:numpy.matrix",
+    "module:time.time"
+  ],
+  "entry": "lambda_function.lambda_handler",
+  "function_summaries": {
+    "lambda_function.lambda_handler": {
+      "early_units": [
+        "external:A.sum",
+        "external:B.reshape",
+        "external:int",
+        "external:numpy.linalg.solve",
+        "external:numpy.matrix",
+        "external:print",
+        "external:time.time",
+        "func:lambda_function.lambda_handler",
+        "func:lambda_function.linpack",
+        "module:numpy.linalg",
+        "module:numpy.matrix",
+        "module:time.time"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    },
+    "lambda_function.linpack": {
+      "early_units": [
+        "external:A.sum",
+        "external:B.reshape",
+        "external:numpy.linalg.solve",
+        "external:numpy.matrix",
+        "external:time.time",
+        "func:lambda_function.linpack",
+        "module:numpy.linalg",
+        "module:numpy.matrix",
+        "module:time.time"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    }
+  },
+  "resources": [],
+  "source": "serverless-faas-workbench/aws/cpu-memory/linpack",
+  "unknowns": [],
+  "warnings": []
+}

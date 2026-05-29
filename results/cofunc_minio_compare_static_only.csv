@@ -1,0 +1,9 @@
+baseline_invoke_minio_gets,baseline_post_snapshot_invoke_ms,delta_ms,invoke_minio_get_delta,mode,mode_invoke_bytes_from_cache,mode_invoke_bytes_from_minio,mode_invoke_minio_gets,mode_invoke_resource_cache_hits,mode_invoke_resource_cache_misses,mode_post_snapshot_invoke_ms,mode_prewarm_bytes,mode_prewarm_bytes_read,mode_prewarm_minio_gets,mode_prewarm_ms,mode_prewarm_s3_hits,mode_prewarm_s3_misses,reduces_invoke_minio_gets,reduction_pct,status,trial_count,workload
+1.0,367.725316,4.668356,0.0,static_data_prewarm,0.0,10485760.0,1.0,0.0,1.0,363.05696,0.0,0.0,0.0,0.010078,0.0,0.0,False,1.269523,ok,3,fn_py_duplicator
+1.0,367.725316,1.482494,0.0,static_full_prewarm,0.0,10485760.0,1.0,0.0,1.0,366.242822,0.0,0.0,0.0,0.233906,0.0,0.0,False,0.403153,ok,3,fn_py_duplicator
+2.0,296.89848,-9.078315,0.0,static_data_prewarm,0.0,1216652.0,2.0,0.0,2.0,305.976795,0.0,0.0,0.0,0.022208,0.0,0.0,False,-3.057717,ok,3,fn_py_face_detection
+2.0,296.89848,-10.667812,0.0,static_full_prewarm,0.0,1216652.0,2.0,0.0,2.0,307.566292,0.0,0.0,0.0,1.758806,0.0,0.0,False,-3.593084,ok,3,fn_py_face_detection
+1.0,2923.28744,-4.070721,0.0,static_data_prewarm,0.0,2853364.0,1.0,0.0,1.0,2927.358161,0.0,0.0,0.0,0.018909,0.0,0.0,False,-0.139251,ok,3,fn_py_image_processing
+1.0,2923.28744,-22.005941,0.0,static_full_prewarm,0.0,2853364.0,1.0,0.0,1.0,2945.293381,0.0,0.0,0.0,1.266601,0.0,0.0,False,-0.752781,ok,3,fn_py_image_processing
+1.0,89.775401,-1.440526,0.0,static_data_prewarm,0.0,3578502.0,1.0,0.0,1.0,91.215927,0.0,0.0,0.0,0.020047,0.0,0.0,False,-1.604589,ok,3,fn_py_thumbnailer
+1.0,89.775401,-4.107975,0.0,static_full_prewarm,0.0,3578502.0,1.0,0.0,1.0,93.883376,0.0,0.0,0.0,1.306668,0.0,0.0,False,-4.575836,ok,3,fn_py_thumbnailer

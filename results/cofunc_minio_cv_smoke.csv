@@ -1,0 +1,5 @@
+baseline_post_snapshot_invoke_ms,delta_ms,mode,mode_post_snapshot_invoke_ms,mode_prewarm_bytes_read,mode_prewarm_ms,mode_prewarm_s3_hits,mode_prewarm_s3_misses,reduction_pct,status,trial_count,workload
+320.945556,191.898721,static_data_prewarm,129.046835,1216652.0,212.773409,2.0,0.0,59.791674,ok,1,fn_py_face_detection
+320.945556,199.48799,static_full_prewarm,121.457566,1216652.0,212.559981,2.0,0.0,62.156333,ok,1,fn_py_face_detection
+25010.011884,1202.124182,static_data_prewarm,23807.887702,10498677.0,201.630357,1.0,0.0,4.806572,ok,1,fn_py_video_processing
+25010.011884,1412.401908,static_full_prewarm,23597.609976,10498677.0,209.66043,1.0,0.0,5.647346,ok,1,fn_py_video_processing

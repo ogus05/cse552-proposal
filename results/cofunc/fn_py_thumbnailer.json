@@ -1,0 +1,163 @@
+{
+  "call_graph": {
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_thumbnailer/execute.py:20:20": [
+      "io.BytesIO"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_thumbnailer/execute.py:20:9": [
+      "PIL.Image.open"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_thumbnailer/execute.py:21:8": [
+      "PIL.Image.open:image.thumbnail"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_thumbnailer/execute.py:22:14": [
+      "io.BytesIO"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_thumbnailer/execute.py:23:8": [
+      "PIL.Image.open:image.save"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_thumbnailer/execute.py:25:8": [
+      "out.seek"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_thumbnailer/execute.py:31:19": [
+      "event.get"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_thumbnailer/execute.py:32:20": [
+      "event.get"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_thumbnailer/execute.py:33:10": [
+      "event.get"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_thumbnailer/execute.py:34:12": [
+      "event.get"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_thumbnailer/execute.py:35:13": [
+      "event.get"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_thumbnailer/execute.py:42:21": [
+      "datetime.datetime.now"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_thumbnailer/execute.py:44:10": [
+      "cofunc.storage.Client.download_stream"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_thumbnailer/execute.py:45:19": [
+      "datetime.datetime.now"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_thumbnailer/execute.py:47:20": [
+      "datetime.datetime.now"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_thumbnailer/execute.py:48:14": [
+      "execute.resize_image"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_thumbnailer/execute.py:49:19": [
+      "resized.getbuffer"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_thumbnailer/execute.py:50:18": [
+      "datetime.datetime.now"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_thumbnailer/execute.py:52:19": [
+      "datetime.datetime.now"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_thumbnailer/execute.py:53:15": [
+      "cofunc.storage.Client.upload_stream"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_thumbnailer/execute.py:54:17": []
+  },
+  "early_units": [
+    "external:PIL.Image.open",
+    "external:PIL.Image.open:image.save",
+    "external:PIL.Image.open:image.thumbnail",
+    "external:cofunc.storage.Client.download_stream",
+    "external:cofunc.storage.Client.upload_stream",
+    "external:datetime.datetime.now",
+    "external:event.get",
+    "external:io.BytesIO",
+    "external:out.seek",
+    "external:resized.getbuffer",
+    "file:UNKNOWN",
+    "func:execute.handler",
+    "func:execute.resize_image",
+    "module:PIL.Image",
+    "module:io",
+    "s3:UNKNOWN",
+    "unknown:unresolved_call"
+  ],
+  "entry": "execute.handler",
+  "function_summaries": {
+    "execute.handler": {
+      "early_units": [
+        "external:PIL.Image.open",
+        "external:PIL.Image.open:image.save",
+        "external:PIL.Image.open:image.thumbnail",
+        "external:cofunc.storage.Client.download_stream",
+        "external:cofunc.storage.Client.upload_stream",
+        "external:datetime.datetime.now",
+        "external:event.get",
+        "external:io.BytesIO",
+        "external:out.seek",
+        "external:resized.getbuffer",
+        "file:UNKNOWN",
+        "func:execute.handler",
+        "func:execute.resize_image",
+        "module:PIL.Image",
+        "module:io",
+        "s3:UNKNOWN",
+        "unknown:unresolved_call"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    },
+    "execute.resize_image": {
+      "early_units": [
+        "external:PIL.Image.open",
+        "external:PIL.Image.open:image.save",
+        "external:PIL.Image.open:image.thumbnail",
+        "external:io.BytesIO",
+        "external:out.seek",
+        "file:UNKNOWN",
+        "func:execute.resize_image",
+        "module:PIL.Image",
+        "module:io"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    }
+  },
+  "resources": [
+    "file:UNKNOWN",
+    "s3:UNKNOWN"
+  ],
+  "source": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_thumbnailer",
+  "unknowns": [
+    {
+      "detail": "event.get('bucket').get",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_thumbnailer/execute.py",
+      "line": 31,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "event.get('bucket').get",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_thumbnailer/execute.py",
+      "line": 32,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "event.get('object').get",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_thumbnailer/execute.py",
+      "line": 33,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "event.get('object').get",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_thumbnailer/execute.py",
+      "line": 34,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "event.get('object').get",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_thumbnailer/execute.py",
+      "line": 35,
+      "reason": "unresolved_call"
+    }
+  ],
+  "warnings": []
+}

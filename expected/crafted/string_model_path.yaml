@@ -1,0 +1,8 @@
+benchmark: string_model_path.py
+entry: string_model_path.handler
+expected:
+  early_units:
+    - func:string_model_path.handler
+    - module:torch
+    - external:torch.load
+    - model:models/resnet.pkl

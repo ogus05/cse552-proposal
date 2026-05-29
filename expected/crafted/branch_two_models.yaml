@@ -1,0 +1,10 @@
+benchmark: branch_two_models.py
+entry: branch_two_models.handler
+expected:
+  early_units:
+    - func:branch_two_models.handler
+    - func:branch_two_models.small
+    - func:branch_two_models.large
+    - external:builtins.open
+    - file:small.pkl
+    - file:large.pkl

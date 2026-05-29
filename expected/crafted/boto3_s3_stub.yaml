@@ -1,0 +1,9 @@
+benchmark: boto3_s3_stub.py
+entry: boto3_s3_stub.handler
+expected:
+  early_units:
+    - func:boto3_s3_stub.handler
+    - module:boto3
+    - external:boto3.client
+    - external:boto3.s3.Client.get_object
+    - s3:mybucket/input.txt

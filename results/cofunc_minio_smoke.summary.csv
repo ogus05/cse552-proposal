@@ -1,0 +1,4 @@
+error,handler_reported_ms,import_ms,legacy_fresh_cold_ms,mode,post_snapshot_invoke_ms,prewarm_attempted,prewarm_bytes_read,prewarm_failed,prewarm_file_hits,prewarm_file_misses,prewarm_ms,prewarm_s3_hits,prewarm_s3_misses,prewarm_skipped,prewarm_succeeded,setup_ms,status,success_count,success_rate,trial_count,workload
+,,142.013439,477.137049,baseline_ready,335.12361,0.0,0.0,0.0,0.0,0.0,0.001567,0.0,0.0,6.0,0.0,0.018265,ok,1,1.0,1,fn_py_duplicator
+,,144.510799,400.191222,static_data_prewarm,255.680423,1.0,10485760.0,0.0,0.0,0.0,127.557002,1.0,0.0,1.0,1.0,0.018627,ok,1,1.0,1,fn_py_duplicator
+,,141.021157,390.86473,static_full_prewarm,249.843573,7.0,10485760.0,3.0,0.0,0.0,135.537642,1.0,0.0,2.0,4.0,0.01697,ok,1,1.0,1,fn_py_duplicator

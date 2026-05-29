@@ -1,0 +1,10 @@
+benchmark: helper_maybe_output.py
+entry: helper_maybe_output.handler
+expected:
+  early_units:
+    - func:helper_maybe_output.handler
+    - func:helper_maybe_output.maybe
+    - external:send_output
+    - func:helper_maybe_output.late
+    - external:builtins.open
+    - file:late.txt

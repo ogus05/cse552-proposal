@@ -1,0 +1,154 @@
+{
+  "call_graph": {
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_finra/fn_py_finra_fetch_slow/execute.py:11:11": [
+      "requests.get"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_finra/fn_py_finra_fetch_slow/execute.py:12:19": [
+      "resp.content.decode"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_finra/fn_py_finra_fetch_slow/execute.py:13:11": [
+      "pandas.read_csv"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_finra/fn_py_finra_fetch_slow/execute.py:13:23": [
+      "io.StringIO"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_finra/fn_py_finra_fetch_slow/execute.py:17:20": [
+      "yfinance.to_dict"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_finra/fn_py_finra_fetch_slow/execute.py:18:11": [
+      "json.dumps"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_finra/fn_py_finra_fetch_slow/execute.py:22:9": [
+      "builtins.open"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_finra/fn_py_finra_fetch_slow/execute.py:23:8": [
+      "builtins.open:file_handle.write"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_finra/fn_py_finra_fetch_slow/execute.py:24:16": [
+      "boto3.client"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_finra/fn_py_finra_fetch_slow/execute.py:28:13": [
+      "boto3.s3.transfer.TransferConfig"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_finra/fn_py_finra_fetch_slow/execute.py:29:4": [
+      "boto3.s3.Client.upload_file"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_finra/fn_py_finra_fetch_slow/execute.py:33:15": [
+      "execute.fetch_data"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_finra/fn_py_finra_fetch_slow/execute.py:34:20": [
+      "execute.serialize_data"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_finra/fn_py_finra_fetch_slow/execute.py:35:4": [
+      "execute.upload_data"
+    ]
+  },
+  "early_units": [
+    "external:boto3.client",
+    "external:boto3.s3.Client.upload_file",
+    "external:boto3.s3.transfer.TransferConfig",
+    "external:builtins.open",
+    "external:builtins.open:file_handle.write",
+    "external:io.StringIO",
+    "external:json.dumps",
+    "external:pandas.read_csv",
+    "external:requests.get",
+    "external:resp.content.decode",
+    "external:yfinance.to_dict",
+    "file:/tmp/yfinance.json",
+    "func:execute.fetch_data",
+    "func:execute.handler",
+    "func:execute.serialize_data",
+    "func:execute.upload_data",
+    "module:boto3",
+    "module:boto3.s3.transfer.TransferConfig",
+    "module:io",
+    "module:json",
+    "module:pandas",
+    "module:requests",
+    "s3:input/yfinance.json",
+    "url:UNKNOWN"
+  ],
+  "entry": "execute.handler",
+  "function_summaries": {
+    "execute.fetch_data": {
+      "early_units": [
+        "external:io.StringIO",
+        "external:pandas.read_csv",
+        "external:requests.get",
+        "external:resp.content.decode",
+        "func:execute.fetch_data",
+        "module:io",
+        "module:pandas",
+        "module:requests",
+        "url:UNKNOWN"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "execute.handler": {
+      "early_units": [
+        "external:boto3.client",
+        "external:boto3.s3.Client.upload_file",
+        "external:boto3.s3.transfer.TransferConfig",
+        "external:builtins.open",
+        "external:builtins.open:file_handle.write",
+        "external:io.StringIO",
+        "external:json.dumps",
+        "external:pandas.read_csv",
+        "external:requests.get",
+        "external:resp.content.decode",
+        "external:yfinance.to_dict",
+        "file:/tmp/yfinance.json",
+        "func:execute.fetch_data",
+        "func:execute.handler",
+        "func:execute.serialize_data",
+        "func:execute.upload_data",
+        "module:boto3",
+        "module:boto3.s3.transfer.TransferConfig",
+        "module:io",
+        "module:json",
+        "module:pandas",
+        "module:requests",
+        "s3:input/yfinance.json",
+        "url:UNKNOWN"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    },
+    "execute.serialize_data": {
+      "early_units": [
+        "external:json.dumps",
+        "external:yfinance.to_dict",
+        "func:execute.serialize_data",
+        "module:json"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "execute.upload_data": {
+      "early_units": [
+        "external:boto3.client",
+        "external:boto3.s3.Client.upload_file",
+        "external:boto3.s3.transfer.TransferConfig",
+        "external:builtins.open",
+        "external:builtins.open:file_handle.write",
+        "file:/tmp/yfinance.json",
+        "func:execute.upload_data",
+        "module:boto3",
+        "module:boto3.s3.transfer.TransferConfig",
+        "s3:input/yfinance.json"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    }
+  },
+  "resources": [
+    "file:/tmp/yfinance.json",
+    "s3:input/yfinance.json",
+    "url:UNKNOWN"
+  ],
+  "source": "/home/ogus05/office/cofunc-artifact/testcases/testcases/chain_py_finra/fn_py_finra_fetch_slow",
+  "unknowns": [],
+  "warnings": []
+}

@@ -1,0 +1,513 @@
+{
+  "call_graph": {
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/lambda_function.py:16:12": [
+      "time.time"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/lambda_function.py:17:12": [
+      "squeezenet.SqueezeNet"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/lambda_function.py:18:10": [
+      "tensorflow.python.keras.preprocessing.image.load_img"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/lambda_function.py:19:8": [
+      "tensorflow.python.keras.preprocessing.image.img_to_array"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/lambda_function.py:20:8": [
+      "numpy.expand_dims"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/lambda_function.py:21:8": [
+      "tensorflow.python.keras.applications.resnet50.preprocess_input"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/lambda_function.py:22:12": [
+      "model.predict"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/lambda_function.py:23:10": [
+      "tensorflow.python.keras.applications.resnet50.decode_predictions"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/lambda_function.py:35:40": [
+      "uuid.uuid4"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/lambda_function.py:36:4": [
+      "boto3.s3.Client.download_file"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/lambda_function.py:38:37": [
+      "uuid.uuid4"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/lambda_function.py:39:4": [
+      "boto3.s3.Client.download_file"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/lambda_function.py:41:22": [
+      "lambda_function.predict"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:100:12": [
+      "tensorflow.python.keras._impl.keras.layers.Convolution2D"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:101:12": [
+      "tensorflow.python.keras._impl.keras.layers.Activation"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:102:12": [
+      "tensorflow.python.keras._impl.keras.layers.GlobalAveragePooling2D"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:103:12": [
+      "tensorflow.python.keras._impl.keras.layers.Activation"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:106:16": [
+      "tensorflow.python.keras._impl.keras.layers.GlobalAveragePooling2D"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:108:16": [
+      "tensorflow.python.keras._impl.keras.layers.GlobalMaxPooling2D"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:112:18": [
+      "ValueError"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:117:17": [
+      "tensorflow.python.keras._impl.keras.engine.topology.get_source_inputs"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:121:12": [
+      "tensorflow.python.keras._impl.keras.models.Model"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:128:27": [
+      "tensorflow.python.keras._impl.keras.utils.get_file"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:132:8": [
+      "model.load_weights"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:134:12": [
+      "tensorflow.python.keras._impl.keras.utils.layer_utils.convert_all_kernels_in_model"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:26:20": [
+      "str"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:33:8": [
+      "tensorflow.python.keras._impl.keras.layers.Convolution2D"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:34:8": [
+      "tensorflow.python.keras._impl.keras.layers.Activation"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:36:11": [
+      "tensorflow.python.keras._impl.keras.layers.Convolution2D"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:37:11": [
+      "tensorflow.python.keras._impl.keras.layers.Activation"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:39:12": [
+      "tensorflow.python.keras._impl.keras.layers.Convolution2D"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:40:12": [
+      "tensorflow.python.keras._impl.keras.layers.Activation"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:42:8": [
+      "tensorflow.python.keras._impl.keras.layers.concatenate"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:55:14": [
+      "ValueError"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:60:14": [
+      "ValueError"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:63:18": [
+      "tensorflow.python.keras._impl.keras.applications.imagenet_utils._obtain_input_shape"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:66:50": [
+      "tensorflow.python.keras._impl.keras.backend.image_data_format"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:70:20": [
+      "tensorflow.python.keras._impl.keras.layers.Input"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:73:24": [
+      "tensorflow.python.keras._impl.keras.layers.Input"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:77:8": [
+      "tensorflow.python.keras._impl.keras.layers.Convolution2D"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:78:8": [
+      "tensorflow.python.keras._impl.keras.layers.Activation"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:79:8": [
+      "tensorflow.python.keras._impl.keras.layers.MaxPooling2D"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:81:8": [
+      "squeezenet.fire_module"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:82:8": [
+      "squeezenet.fire_module"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:83:8": [
+      "tensorflow.python.keras._impl.keras.layers.MaxPooling2D"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:85:8": [
+      "squeezenet.fire_module"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:86:8": [
+      "squeezenet.fire_module"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:87:8": [
+      "tensorflow.python.keras._impl.keras.layers.MaxPooling2D"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:89:8": [
+      "squeezenet.fire_module"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:90:8": [
+      "squeezenet.fire_module"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:91:8": [
+      "squeezenet.fire_module"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:92:8": [
+      "squeezenet.fire_module"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py:98:12": [
+      "tensorflow.python.keras._impl.keras.layers.Dropout"
+    ]
+  },
+  "early_units": [
+    "external:ValueError",
+    "external:boto3.s3.Client.download_file",
+    "external:model.load_weights",
+    "external:model.predict",
+    "external:numpy.expand_dims",
+    "external:str",
+    "external:tensorflow.python.keras._impl.keras.applications.imagenet_utils._obtain_input_shape",
+    "external:tensorflow.python.keras._impl.keras.backend.image_data_format",
+    "external:tensorflow.python.keras._impl.keras.engine.topology.get_source_inputs",
+    "external:tensorflow.python.keras._impl.keras.layers.Activation",
+    "external:tensorflow.python.keras._impl.keras.layers.Convolution2D",
+    "external:tensorflow.python.keras._impl.keras.layers.Dropout",
+    "external:tensorflow.python.keras._impl.keras.layers.GlobalAveragePooling2D",
+    "external:tensorflow.python.keras._impl.keras.layers.GlobalMaxPooling2D",
+    "external:tensorflow.python.keras._impl.keras.layers.Input",
+    "external:tensorflow.python.keras._impl.keras.layers.MaxPooling2D",
+    "external:tensorflow.python.keras._impl.keras.layers.concatenate",
+    "external:tensorflow.python.keras._impl.keras.models.Model",
+    "external:tensorflow.python.keras._impl.keras.utils.get_file",
+    "external:tensorflow.python.keras._impl.keras.utils.layer_utils.convert_all_kernels_in_model",
+    "external:tensorflow.python.keras.applications.resnet50.decode_predictions",
+    "external:tensorflow.python.keras.applications.resnet50.preprocess_input",
+    "external:tensorflow.python.keras.preprocessing.image.img_to_array",
+    "external:tensorflow.python.keras.preprocessing.image.load_img",
+    "external:time.time",
+    "external:uuid.uuid4",
+    "func:lambda_function.lambda_handler",
+    "func:lambda_function.predict",
+    "func:squeezenet.SqueezeNet",
+    "func:squeezenet.fire_module",
+    "module:numpy",
+    "module:tensorflow.python.keras._impl.keras.applications.imagenet_utils._obtain_input_shape",
+    "module:tensorflow.python.keras._impl.keras.backend",
+    "module:tensorflow.python.keras._impl.keras.engine.topology.get_source_inputs",
+    "module:tensorflow.python.keras._impl.keras.layers.Activation",
+    "module:tensorflow.python.keras._impl.keras.layers.Convolution2D",
+    "module:tensorflow.python.keras._impl.keras.layers.Dropout",
+    "module:tensorflow.python.keras._impl.keras.layers.GlobalAveragePooling2D",
+    "module:tensorflow.python.keras._impl.keras.layers.GlobalMaxPooling2D",
+    "module:tensorflow.python.keras._impl.keras.layers.Input",
+    "module:tensorflow.python.keras._impl.keras.layers.MaxPooling2D",
+    "module:tensorflow.python.keras._impl.keras.layers.concatenate",
+    "module:tensorflow.python.keras._impl.keras.models.Model",
+    "module:tensorflow.python.keras._impl.keras.utils.get_file",
+    "module:tensorflow.python.keras._impl.keras.utils.layer_utils",
+    "module:tensorflow.python.keras.applications.resnet50.decode_predictions",
+    "module:tensorflow.python.keras.applications.resnet50.preprocess_input",
+    "module:tensorflow.python.keras.preprocessing.image",
+    "module:time.time",
+    "module:uuid",
+    "s3:UNKNOWN",
+    "unknown:unresolved_call"
+  ],
+  "entry": "lambda_function.lambda_handler",
+  "function_summaries": {
+    "lambda_function.lambda_handler": {
+      "early_units": [
+        "external:ValueError",
+        "external:boto3.s3.Client.download_file",
+        "external:model.load_weights",
+        "external:model.predict",
+        "external:numpy.expand_dims",
+        "external:str",
+        "external:tensorflow.python.keras._impl.keras.applications.imagenet_utils._obtain_input_shape",
+        "external:tensorflow.python.keras._impl.keras.backend.image_data_format",
+        "external:tensorflow.python.keras._impl.keras.engine.topology.get_source_inputs",
+        "external:tensorflow.python.keras._impl.keras.layers.Activation",
+        "external:tensorflow.python.keras._impl.keras.layers.Convolution2D",
+        "external:tensorflow.python.keras._impl.keras.layers.Dropout",
+        "external:tensorflow.python.keras._impl.keras.layers.GlobalAveragePooling2D",
+        "external:tensorflow.python.keras._impl.keras.layers.GlobalMaxPooling2D",
+        "external:tensorflow.python.keras._impl.keras.layers.Input",
+        "external:tensorflow.python.keras._impl.keras.layers.MaxPooling2D",
+        "external:tensorflow.python.keras._impl.keras.layers.concatenate",
+        "external:tensorflow.python.keras._impl.keras.models.Model",
+        "external:tensorflow.python.keras._impl.keras.utils.get_file",
+        "external:tensorflow.python.keras._impl.keras.utils.layer_utils.convert_all_kernels_in_model",
+        "external:tensorflow.python.keras.applications.resnet50.decode_predictions",
+        "external:tensorflow.python.keras.applications.resnet50.preprocess_input",
+        "external:tensorflow.python.keras.preprocessing.image.img_to_array",
+        "external:tensorflow.python.keras.preprocessing.image.load_img",
+        "external:time.time",
+        "external:uuid.uuid4",
+        "func:lambda_function.lambda_handler",
+        "func:lambda_function.predict",
+        "func:squeezenet.SqueezeNet",
+        "func:squeezenet.fire_module",
+        "module:numpy",
+        "module:tensorflow.python.keras._impl.keras.applications.imagenet_utils._obtain_input_shape",
+        "module:tensorflow.python.keras._impl.keras.backend",
+        "module:tensorflow.python.keras._impl.keras.engine.topology.get_source_inputs",
+        "module:tensorflow.python.keras._impl.keras.layers.Activation",
+        "module:tensorflow.python.keras._impl.keras.layers.Convolution2D",
+        "module:tensorflow.python.keras._impl.keras.layers.Dropout",
+        "module:tensorflow.python.keras._impl.keras.layers.GlobalAveragePooling2D",
+        "module:tensorflow.python.keras._impl.keras.layers.GlobalMaxPooling2D",
+        "module:tensorflow.python.keras._impl.keras.layers.Input",
+        "module:tensorflow.python.keras._impl.keras.layers.MaxPooling2D",
+        "module:tensorflow.python.keras._impl.keras.layers.concatenate",
+        "module:tensorflow.python.keras._impl.keras.models.Model",
+        "module:tensorflow.python.keras._impl.keras.utils.get_file",
+        "module:tensorflow.python.keras._impl.keras.utils.layer_utils",
+        "module:tensorflow.python.keras.applications.resnet50.decode_predictions",
+        "module:tensorflow.python.keras.applications.resnet50.preprocess_input",
+        "module:tensorflow.python.keras.preprocessing.image",
+        "module:time.time",
+        "module:uuid",
+        "s3:UNKNOWN",
+        "unknown:unresolved_call"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    },
+    "lambda_function.predict": {
+      "early_units": [
+        "external:ValueError",
+        "external:model.load_weights",
+        "external:model.predict",
+        "external:numpy.expand_dims",
+        "external:str",
+        "external:tensorflow.python.keras._impl.keras.applications.imagenet_utils._obtain_input_shape",
+        "external:tensorflow.python.keras._impl.keras.backend.image_data_format",
+        "external:tensorflow.python.keras._impl.keras.engine.topology.get_source_inputs",
+        "external:tensorflow.python.keras._impl.keras.layers.Activation",
+        "external:tensorflow.python.keras._impl.keras.layers.Convolution2D",
+        "external:tensorflow.python.keras._impl.keras.layers.Dropout",
+        "external:tensorflow.python.keras._impl.keras.layers.GlobalAveragePooling2D",
+        "external:tensorflow.python.keras._impl.keras.layers.GlobalMaxPooling2D",
+        "external:tensorflow.python.keras._impl.keras.layers.Input",
+        "external:tensorflow.python.keras._impl.keras.layers.MaxPooling2D",
+        "external:tensorflow.python.keras._impl.keras.layers.concatenate",
+        "external:tensorflow.python.keras._impl.keras.models.Model",
+        "external:tensorflow.python.keras._impl.keras.utils.get_file",
+        "external:tensorflow.python.keras._impl.keras.utils.layer_utils.convert_all_kernels_in_model",
+        "external:tensorflow.python.keras.applications.resnet50.decode_predictions",
+        "external:tensorflow.python.keras.applications.resnet50.preprocess_input",
+        "external:tensorflow.python.keras.preprocessing.image.img_to_array",
+        "external:tensorflow.python.keras.preprocessing.image.load_img",
+        "external:time.time",
+        "func:lambda_function.predict",
+        "func:squeezenet.SqueezeNet",
+        "func:squeezenet.fire_module",
+        "module:numpy",
+        "module:tensorflow.python.keras._impl.keras.applications.imagenet_utils._obtain_input_shape",
+        "module:tensorflow.python.keras._impl.keras.backend",
+        "module:tensorflow.python.keras._impl.keras.engine.topology.get_source_inputs",
+        "module:tensorflow.python.keras._impl.keras.layers.Activation",
+        "module:tensorflow.python.keras._impl.keras.layers.Convolution2D",
+        "module:tensorflow.python.keras._impl.keras.layers.Dropout",
+        "module:tensorflow.python.keras._impl.keras.layers.GlobalAveragePooling2D",
+        "module:tensorflow.python.keras._impl.keras.layers.GlobalMaxPooling2D",
+        "module:tensorflow.python.keras._impl.keras.layers.Input",
+        "module:tensorflow.python.keras._impl.keras.layers.MaxPooling2D",
+        "module:tensorflow.python.keras._impl.keras.layers.concatenate",
+        "module:tensorflow.python.keras._impl.keras.models.Model",
+        "module:tensorflow.python.keras._impl.keras.utils.get_file",
+        "module:tensorflow.python.keras._impl.keras.utils.layer_utils",
+        "module:tensorflow.python.keras.applications.resnet50.decode_predictions",
+        "module:tensorflow.python.keras.applications.resnet50.preprocess_input",
+        "module:tensorflow.python.keras.preprocessing.image",
+        "module:time.time",
+        "unknown:unresolved_call"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "squeezenet.SqueezeNet": {
+      "early_units": [
+        "external:ValueError",
+        "external:model.load_weights",
+        "external:str",
+        "external:tensorflow.python.keras._impl.keras.applications.imagenet_utils._obtain_input_shape",
+        "external:tensorflow.python.keras._impl.keras.backend.image_data_format",
+        "external:tensorflow.python.keras._impl.keras.engine.topology.get_source_inputs",
+        "external:tensorflow.python.keras._impl.keras.layers.Activation",
+        "external:tensorflow.python.keras._impl.keras.layers.Convolution2D",
+        "external:tensorflow.python.keras._impl.keras.layers.Dropout",
+        "external:tensorflow.python.keras._impl.keras.layers.GlobalAveragePooling2D",
+        "external:tensorflow.python.keras._impl.keras.layers.GlobalMaxPooling2D",
+        "external:tensorflow.python.keras._impl.keras.layers.Input",
+        "external:tensorflow.python.keras._impl.keras.layers.MaxPooling2D",
+        "external:tensorflow.python.keras._impl.keras.layers.concatenate",
+        "external:tensorflow.python.keras._impl.keras.models.Model",
+        "external:tensorflow.python.keras._impl.keras.utils.get_file",
+        "external:tensorflow.python.keras._impl.keras.utils.layer_utils.convert_all_kernels_in_model",
+        "func:squeezenet.SqueezeNet",
+        "func:squeezenet.fire_module",
+        "module:tensorflow.python.keras._impl.keras.applications.imagenet_utils._obtain_input_shape",
+        "module:tensorflow.python.keras._impl.keras.backend",
+        "module:tensorflow.python.keras._impl.keras.engine.topology.get_source_inputs",
+        "module:tensorflow.python.keras._impl.keras.layers.Activation",
+        "module:tensorflow.python.keras._impl.keras.layers.Convolution2D",
+        "module:tensorflow.python.keras._impl.keras.layers.Dropout",
+        "module:tensorflow.python.keras._impl.keras.layers.GlobalAveragePooling2D",
+        "module:tensorflow.python.keras._impl.keras.layers.GlobalMaxPooling2D",
+        "module:tensorflow.python.keras._impl.keras.layers.Input",
+        "module:tensorflow.python.keras._impl.keras.layers.MaxPooling2D",
+        "module:tensorflow.python.keras._impl.keras.layers.concatenate",
+        "module:tensorflow.python.keras._impl.keras.models.Model",
+        "module:tensorflow.python.keras._impl.keras.utils.get_file",
+        "module:tensorflow.python.keras._impl.keras.utils.layer_utils",
+        "unknown:unresolved_call"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "squeezenet.fire_module": {
+      "early_units": [
+        "external:str",
+        "external:tensorflow.python.keras._impl.keras.layers.Activation",
+        "external:tensorflow.python.keras._impl.keras.layers.Convolution2D",
+        "external:tensorflow.python.keras._impl.keras.layers.concatenate",
+        "func:squeezenet.fire_module",
+        "module:tensorflow.python.keras._impl.keras.layers.Activation",
+        "module:tensorflow.python.keras._impl.keras.layers.Convolution2D",
+        "module:tensorflow.python.keras._impl.keras.layers.concatenate",
+        "unknown:unresolved_call"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    }
+  },
+  "resources": [
+    "s3:UNKNOWN"
+  ],
+  "source": "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification",
+  "unknowns": [
+    {
+      "detail": "'{}{}'.format",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/lambda_function.py",
+      "line": 35,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "'{}{}'.format",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/lambda_function.py",
+      "line": 38,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "Convolution2D(squeeze, (1, 1), padding='valid', name=s_id + sq1x1)",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py",
+      "line": 33,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "Activation('relu', name=s_id + relu + sq1x1)",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py",
+      "line": 34,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "Convolution2D(expand, (1, 1), padding='valid', name=s_id + exp1x1)",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py",
+      "line": 36,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "Activation('relu', name=s_id + relu + exp1x1)",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py",
+      "line": 37,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "Convolution2D(expand, (3, 3), padding='same', name=s_id + exp3x3)",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py",
+      "line": 39,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "Activation('relu', name=s_id + relu + exp3x3)",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py",
+      "line": 40,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "Convolution2D(64, (3, 3), strides=(2, 2), padding='valid', name='conv1')",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py",
+      "line": 77,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "Activation('relu', name='relu_conv1')",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py",
+      "line": 78,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "MaxPooling2D(pool_size=(3, 3), strides=(2, 2), name='pool1')",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py",
+      "line": 79,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "MaxPooling2D(pool_size=(3, 3), strides=(2, 2), name='pool3')",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py",
+      "line": 83,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "MaxPooling2D(pool_size=(3, 3), strides=(2, 2), name='pool5')",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py",
+      "line": 87,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "Dropout(0.5, name='drop9')",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py",
+      "line": 98,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "Convolution2D(classes, (1, 1), padding='valid', name='conv10')",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py",
+      "line": 100,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "Activation('relu', name='relu_conv10')",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py",
+      "line": 101,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "GlobalAveragePooling2D()",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py",
+      "line": 102,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "Activation('softmax', name='loss')",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py",
+      "line": 103,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "GlobalAveragePooling2D()",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py",
+      "line": 106,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "GlobalMaxPooling2D()",
+      "file": "serverless-faas-workbench/aws/cpu-memory/model_serving/cnn_image_classification/squeezenet.py",
+      "line": 108,
+      "reason": "unresolved_call"
+    }
+  ],
+  "warnings": []
+}

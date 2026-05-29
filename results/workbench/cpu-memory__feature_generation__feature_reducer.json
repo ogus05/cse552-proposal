@@ -1,0 +1,129 @@
+{
+  "call_graph": {
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/feature_reducer/lambda_function.py:11:16": [
+      "s3.Bucket"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/feature_reducer/lambda_function.py:16:15": [
+      "s3_bucket.objects.all"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/feature_reducer/lambda_function.py:17:15": [],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/feature_reducer/lambda_function.py:18:16": [
+      "time.time"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/feature_reducer/lambda_function.py:19:15": [
+      "body.replace"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/feature_reducer/lambda_function.py:20:8": [
+      "result.extend"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/feature_reducer/lambda_function.py:21:19": [
+      "time.time"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/feature_reducer/lambda_function.py:23:10": [
+      "len"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/feature_reducer/lambda_function.py:23:4": [
+      "print"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/feature_reducer/lambda_function.py:25:17": [
+      "sklearn.feature_extraction.text.TfidfVectorizer"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/feature_reducer/lambda_function.py:26:14": [
+      "str"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/feature_reducer/lambda_function.py:26:18": [
+      "tfidf_vect.get_feature_names"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/feature_reducer/lambda_function.py:27:14": [
+      "feature.lstrip"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/feature_reducer/lambda_function.py:30:30": [
+      "str"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/feature_generation/feature_reducer/lambda_function.py:30:4": [
+      "boto3.s3.Client.put_object"
+    ]
+  },
+  "early_units": [
+    "external:body.replace",
+    "external:boto3.s3.Client.put_object",
+    "external:feature.lstrip",
+    "external:len",
+    "external:print",
+    "external:result.extend",
+    "external:s3.Bucket",
+    "external:s3_bucket.objects.all",
+    "external:sklearn.feature_extraction.text.TfidfVectorizer",
+    "external:str",
+    "external:tfidf_vect.get_feature_names",
+    "external:time.time",
+    "func:lambda_function.lambda_handler",
+    "module:sklearn.feature_extraction.text.TfidfVectorizer",
+    "module:time.time",
+    "s3:UNKNOWN",
+    "unknown:unresolved_call"
+  ],
+  "entry": "lambda_function.lambda_handler",
+  "function_summaries": {
+    "lambda_function.lambda_handler": {
+      "early_units": [
+        "external:body.replace",
+        "external:boto3.s3.Client.put_object",
+        "external:feature.lstrip",
+        "external:len",
+        "external:print",
+        "external:result.extend",
+        "external:s3.Bucket",
+        "external:s3_bucket.objects.all",
+        "external:sklearn.feature_extraction.text.TfidfVectorizer",
+        "external:str",
+        "external:tfidf_vect.get_feature_names",
+        "external:time.time",
+        "func:lambda_function.lambda_handler",
+        "module:sklearn.feature_extraction.text.TfidfVectorizer",
+        "module:time.time",
+        "s3:UNKNOWN",
+        "unknown:unresolved_call"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    }
+  },
+  "resources": [
+    "s3:UNKNOWN"
+  ],
+  "source": "serverless-faas-workbench/aws/cpu-memory/feature_generation/feature_reducer",
+  "unknowns": [
+    {
+      "detail": "obj.get()['Body'].read",
+      "file": "serverless-faas-workbench/aws/cpu-memory/feature_generation/feature_reducer/lambda_function.py",
+      "line": 17,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "body.replace(\"'\", '').split",
+      "file": "serverless-faas-workbench/aws/cpu-memory/feature_generation/feature_reducer/lambda_function.py",
+      "line": 19,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "TfidfVectorizer().fit",
+      "file": "serverless-faas-workbench/aws/cpu-memory/feature_generation/feature_reducer/lambda_function.py",
+      "line": 25,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "feature.lstrip('[').rstrip",
+      "file": "serverless-faas-workbench/aws/cpu-memory/feature_generation/feature_reducer/lambda_function.py",
+      "line": 27,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "feature.lstrip('[').rstrip(']').replace",
+      "file": "serverless-faas-workbench/aws/cpu-memory/feature_generation/feature_reducer/lambda_function.py",
+      "line": 27,
+      "reason": "unresolved_call"
+    }
+  ],
+  "warnings": []
+}

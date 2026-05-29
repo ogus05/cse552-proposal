@@ -1,0 +1,73 @@
+{
+  "call_graph": {
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_json/execute.py:10:11": [
+      "f.read"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_json/execute.py:12:16": [
+      "json.loads"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_json/execute.py:13:15": [
+      "json.dumps"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_json/execute.py:17:4": [
+      "execute.lambda_handler"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_json/execute.py:9:8": [
+      "urllib.request.urlopen"
+    ]
+  },
+  "early_units": [
+    "external:f.read",
+    "external:json.dumps",
+    "external:json.loads",
+    "external:urllib.request.urlopen",
+    "func:execute.handler",
+    "func:execute.lambda_handler",
+    "module:json",
+    "module:urllib.request.urlopen",
+    "unknown:unresolved_call"
+  ],
+  "entry": "execute.handler",
+  "function_summaries": {
+    "execute.handler": {
+      "early_units": [
+        "external:f.read",
+        "external:json.dumps",
+        "external:json.loads",
+        "external:urllib.request.urlopen",
+        "func:execute.handler",
+        "func:execute.lambda_handler",
+        "module:json",
+        "module:urllib.request.urlopen",
+        "unknown:unresolved_call"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "execute.lambda_handler": {
+      "early_units": [
+        "external:f.read",
+        "external:json.dumps",
+        "external:json.loads",
+        "external:urllib.request.urlopen",
+        "func:execute.lambda_handler",
+        "module:json",
+        "module:urllib.request.urlopen",
+        "unknown:unresolved_call"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    }
+  },
+  "resources": [],
+  "source": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_json",
+  "unknowns": [
+    {
+      "detail": "f.read().decode",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_json/execute.py",
+      "line": 10,
+      "reason": "unresolved_call"
+    }
+  ],
+  "warnings": []
+}

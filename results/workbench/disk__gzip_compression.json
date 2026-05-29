@@ -1,0 +1,72 @@
+{
+  "call_graph": {
+    "serverless-faas-workbench/aws/disk/gzip_compression/lambda_function.py:10:12": [
+      "time.time"
+    ],
+    "serverless-faas-workbench/aws/disk/gzip_compression/lambda_function.py:11:9": [
+      "builtins.open"
+    ],
+    "serverless-faas-workbench/aws/disk/gzip_compression/lambda_function.py:12:16": [
+      "os.urandom"
+    ],
+    "serverless-faas-workbench/aws/disk/gzip_compression/lambda_function.py:12:8": [
+      "builtins.open:file_handle.write"
+    ],
+    "serverless-faas-workbench/aws/disk/gzip_compression/lambda_function.py:15:9": [
+      "builtins.open"
+    ],
+    "serverless-faas-workbench/aws/disk/gzip_compression/lambda_function.py:16:16": [
+      "time.time"
+    ],
+    "serverless-faas-workbench/aws/disk/gzip_compression/lambda_function.py:17:13": [
+      "gzip.open"
+    ],
+    "serverless-faas-workbench/aws/disk/gzip_compression/lambda_function.py:18:12": [
+      "gz.writelines"
+    ],
+    "serverless-faas-workbench/aws/disk/gzip_compression/lambda_function.py:21:4": [
+      "print"
+    ]
+  },
+  "early_units": [
+    "external:builtins.open",
+    "external:builtins.open:file_handle.write",
+    "external:gz.writelines",
+    "external:gzip.open",
+    "external:os.urandom",
+    "external:print",
+    "external:time.time",
+    "file:/tmp/file",
+    "func:lambda_function.lambda_handler",
+    "module:gzip",
+    "module:os",
+    "module:time.time"
+  ],
+  "entry": "lambda_function.lambda_handler",
+  "function_summaries": {
+    "lambda_function.lambda_handler": {
+      "early_units": [
+        "external:builtins.open",
+        "external:builtins.open:file_handle.write",
+        "external:gz.writelines",
+        "external:gzip.open",
+        "external:os.urandom",
+        "external:print",
+        "external:time.time",
+        "file:/tmp/file",
+        "func:lambda_function.lambda_handler",
+        "module:gzip",
+        "module:os",
+        "module:time.time"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    }
+  },
+  "resources": [
+    "file:/tmp/file"
+  ],
+  "source": "serverless-faas-workbench/aws/disk/gzip_compression",
+  "unknowns": [],
+  "warnings": []
+}

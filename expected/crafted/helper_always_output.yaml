@@ -1,0 +1,7 @@
+benchmark: helper_always_output.py
+entry: helper_always_output.handler
+expected:
+  early_units:
+    - func:helper_always_output.handler
+    - func:helper_always_output.always
+    - external:send_output

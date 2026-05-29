@@ -1,0 +1,61 @@
+{
+  "call_graph": {
+    "serverless-faas-workbench/aws/cpu-memory/chameleon/lambda_function.py:24:12": [
+      "time.time"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/chameleon/lambda_function.py:25:11": [
+      "chameleon.PageTemplate"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/chameleon/lambda_function.py:28:13": [
+      "range"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/chameleon/lambda_function.py:34:11": [
+      "chameleon.PageTemplate.render"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/chameleon/lambda_function.py:37:13": [
+      "json.dumps"
+    ]
+  },
+  "early_units": [
+    "external:chameleon.PageTemplate",
+    "external:chameleon.PageTemplate.render",
+    "external:json.dumps",
+    "external:range",
+    "external:time.time",
+    "func:lambda_function.lambda_handler",
+    "module:chameleon.PageTemplate",
+    "module:json",
+    "module:time.time",
+    "unknown:unsupported_assignment"
+  ],
+  "entry": "lambda_function.lambda_handler",
+  "function_summaries": {
+    "lambda_function.lambda_handler": {
+      "early_units": [
+        "external:chameleon.PageTemplate",
+        "external:chameleon.PageTemplate.render",
+        "external:json.dumps",
+        "external:range",
+        "external:time.time",
+        "func:lambda_function.lambda_handler",
+        "module:chameleon.PageTemplate",
+        "module:json",
+        "module:time.time",
+        "unknown:unsupported_assignment"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    }
+  },
+  "resources": [],
+  "source": "serverless-faas-workbench/aws/cpu-memory/chameleon",
+  "unknowns": [
+    {
+      "detail": "assignment target is unsupported",
+      "file": "serverless-faas-workbench/aws/cpu-memory/chameleon/lambda_function.py",
+      "line": 29,
+      "reason": "unsupported_assignment"
+    }
+  ],
+  "warnings": []
+}

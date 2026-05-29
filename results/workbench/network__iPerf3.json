@@ -1,0 +1,48 @@
+{
+  "call_graph": {
+    "serverless-faas-workbench/aws/network/iPerf3/lambda_function.py:18:9": [
+      "subprocess.Popen"
+    ],
+    "serverless-faas-workbench/aws/network/iPerf3/lambda_function.py:32:15": [
+      "sp.communicate"
+    ],
+    "serverless-faas-workbench/aws/network/iPerf3/lambda_function.py:51:31": [
+      "lambda_function.network_test"
+    ]
+  },
+  "early_units": [
+    "external:sp.communicate",
+    "external:subprocess.Popen",
+    "func:lambda_function.lambda_handler",
+    "func:lambda_function.network_test",
+    "module:subprocess"
+  ],
+  "entry": "lambda_function.lambda_handler",
+  "function_summaries": {
+    "lambda_function.lambda_handler": {
+      "early_units": [
+        "external:sp.communicate",
+        "external:subprocess.Popen",
+        "func:lambda_function.lambda_handler",
+        "func:lambda_function.network_test",
+        "module:subprocess"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    },
+    "lambda_function.network_test": {
+      "early_units": [
+        "external:sp.communicate",
+        "external:subprocess.Popen",
+        "func:lambda_function.network_test",
+        "module:subprocess"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    }
+  },
+  "resources": [],
+  "source": "serverless-faas-workbench/aws/network/iPerf3",
+  "unknowns": [],
+  "warnings": []
+}

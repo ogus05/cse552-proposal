@@ -1,0 +1,13 @@
+error,handler_reported_ms,import_ms,invoke_bytes_from_cache,invoke_bytes_from_minio,invoke_minio_gets,invoke_resource_cache_hits,invoke_resource_cache_misses,legacy_fresh_cold_ms,mode,post_snapshot_invoke_ms,prewarm_attempted,prewarm_bytes,prewarm_bytes_read,prewarm_failed,prewarm_file_hits,prewarm_file_misses,prewarm_minio_gets,prewarm_ms,prewarm_s3_hits,prewarm_s3_misses,prewarm_skipped,prewarm_succeeded,setup_ms,status,success_count,success_rate,trial_count,workload
+,,1.104913,0.0,10485760.0,1.0,0.0,1.0,368.832532,baseline_ready,367.725316,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.001487,0.0,0.0,6.0,0.0,271.655342,ok,3,1.0,3,fn_py_duplicator
+,,1.082502,0.0,10485760.0,1.0,0.0,1.0,364.143876,static_data_prewarm,363.05696,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.010078,0.0,0.0,2.0,0.0,266.965936,ok,3,1.0,3,fn_py_duplicator
+,,1.087008,0.0,10485760.0,1.0,0.0,1.0,367.32983,static_full_prewarm,366.242822,6.0,0.0,0.0,3.0,0.0,0.0,0.0,0.233906,0.0,0.0,3.0,3.0,269.769343,ok,3,1.0,3,fn_py_duplicator
+,,123.120536,0.0,1216652.0,2.0,0.0,2.0,419.638015,baseline_ready,296.89848,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.002014,0.0,0.0,19.0,0.0,273.224135,ok,3,1.0,3,fn_py_face_detection
+,,119.453334,0.0,1216652.0,2.0,0.0,2.0,426.250602,static_data_prewarm,305.976795,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.022208,0.0,0.0,2.0,0.0,266.791702,ok,3,1.0,3,fn_py_face_detection
+,,119.691545,0.0,1216652.0,2.0,0.0,2.0,429.684395,static_full_prewarm,307.566292,18.0,0.0,0.0,12.0,0.0,0.0,0.0,1.758806,0.0,0.0,3.0,6.0,269.260929,ok,3,1.0,3,fn_py_face_detection
+,,14.627133,0.0,2853364.0,1.0,0.0,1.0,2938.112754,baseline_ready,2923.28744,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.001591,0.0,0.0,28.0,0.0,268.814041,ok,3,1.0,3,fn_py_image_processing
+,,14.552233,0.0,2853364.0,1.0,0.0,1.0,2942.028943,static_data_prewarm,2927.358161,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.018909,0.0,0.0,3.0,0.0,268.147047,ok,3,1.0,3,fn_py_image_processing
+,,14.604992,0.0,2853364.0,1.0,0.0,1.0,2960.44277,static_full_prewarm,2945.293381,24.0,0.0,0.0,16.0,0.0,0.0,0.0,1.266601,0.0,0.0,4.0,8.0,265.578161,ok,3,1.0,3,fn_py_image_processing
+,89.754,13.652977,0.0,3578502.0,1.0,0.0,1.0,103.365594,baseline_ready,89.775401,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.00153,0.0,0.0,17.0,0.0,267.207118,ok,3,1.0,3,fn_py_thumbnailer
+,91.191,13.701442,0.0,3578502.0,1.0,0.0,1.0,104.917369,static_data_prewarm,91.215927,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.020047,0.0,0.0,3.0,0.0,267.27852,ok,3,1.0,3,fn_py_thumbnailer
+,93.864,13.605087,0.0,3578502.0,1.0,0.0,1.0,107.478951,static_full_prewarm,93.883376,22.0,0.0,0.0,17.0,0.0,0.0,0.0,1.306668,0.0,0.0,4.0,5.0,267.305889,ok,3,1.0,3,fn_py_thumbnailer

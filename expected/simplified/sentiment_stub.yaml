@@ -1,0 +1,11 @@
+benchmark: sentiment_stub
+entry: app.handler
+expected:
+  early_units:
+    - func:app.handler
+    - func:app.load_model
+    - module:pickle
+    - external:builtins.open
+    - file:data/model.pkl
+    - external:pickle.load
+    - model:UNKNOWN

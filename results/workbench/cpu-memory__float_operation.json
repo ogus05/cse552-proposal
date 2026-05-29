@@ -1,0 +1,79 @@
+{
+  "call_graph": {
+    "serverless-faas-workbench/aws/cpu-memory/float_operation/lambda_function.py:10:17": [
+      "math.sqrt"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/float_operation/lambda_function.py:16:8": [
+      "int"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/float_operation/lambda_function.py:17:13": [
+      "lambda_function.float_operations"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/float_operation/lambda_function.py:18:4": [
+      "print"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/float_operation/lambda_function.py:6:12": [
+      "time.time"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/float_operation/lambda_function.py:7:13": [
+      "range"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/float_operation/lambda_function.py:8:16": [
+      "math.sin"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/float_operation/lambda_function.py:9:16": [
+      "math.cos"
+    ]
+  },
+  "early_units": [
+    "external:int",
+    "external:math.cos",
+    "external:math.sin",
+    "external:math.sqrt",
+    "external:print",
+    "external:range",
+    "external:time.time",
+    "func:lambda_function.float_operations",
+    "func:lambda_function.lambda_handler",
+    "module:math",
+    "module:time.time"
+  ],
+  "entry": "lambda_function.lambda_handler",
+  "function_summaries": {
+    "lambda_function.float_operations": {
+      "early_units": [
+        "external:math.cos",
+        "external:math.sin",
+        "external:math.sqrt",
+        "external:range",
+        "external:time.time",
+        "func:lambda_function.float_operations",
+        "module:math",
+        "module:time.time"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "lambda_function.lambda_handler": {
+      "early_units": [
+        "external:int",
+        "external:math.cos",
+        "external:math.sin",
+        "external:math.sqrt",
+        "external:print",
+        "external:range",
+        "external:time.time",
+        "func:lambda_function.float_operations",
+        "func:lambda_function.lambda_handler",
+        "module:math",
+        "module:time.time"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    }
+  },
+  "resources": [],
+  "source": "serverless-faas-workbench/aws/cpu-memory/float_operation",
+  "unknowns": [],
+  "warnings": []
+}

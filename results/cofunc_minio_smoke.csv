@@ -1,0 +1,3 @@
+baseline_post_snapshot_invoke_ms,delta_ms,mode,mode_post_snapshot_invoke_ms,mode_prewarm_bytes_read,mode_prewarm_ms,mode_prewarm_s3_hits,mode_prewarm_s3_misses,reduction_pct,status,trial_count,workload
+335.12361,79.443187,static_data_prewarm,255.680423,10485760.0,127.557002,1.0,0.0,23.705637,ok,1,fn_py_duplicator
+335.12361,85.280037,static_full_prewarm,249.843573,10485760.0,135.537642,1.0,0.0,25.447338,ok,1,fn_py_duplicator

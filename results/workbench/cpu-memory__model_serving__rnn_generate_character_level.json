@@ -1,0 +1,92 @@
+{
+  "call_graph": {
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/rnn_generate_character_level/lambda_function.py:34:8": [
+      "boto3.s3.Client.download_file"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/rnn_generate_character_level/lambda_function.py:36:9": [
+      "builtins.open"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/rnn_generate_character_level/lambda_function.py:37:17": [
+      "pickle.load"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/rnn_generate_character_level/lambda_function.py:48:8": [
+      "boto3.s3.Client.download_file"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/rnn_generate_character_level/lambda_function.py:50:16": [
+      "rnn.RNN"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/rnn_generate_character_level/lambda_function.py:51:30": [
+      "torch.load"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/rnn_generate_character_level/lambda_function.py:51:4": [
+      "rnn_model.load_state_dict"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/rnn_generate_character_level/lambda_function.py:52:4": [
+      "rnn_model.eval"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/rnn_generate_character_level/lambda_function.py:54:12": [
+      "time.time"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/rnn_generate_character_level/lambda_function.py:55:19": [
+      "list"
+    ],
+    "serverless-faas-workbench/aws/cpu-memory/model_serving/rnn_generate_character_level/lambda_function.py:55:24": [
+      "rnn_model.samples"
+    ]
+  },
+  "early_units": [
+    "external:boto3.s3.Client.download_file",
+    "external:builtins.open",
+    "external:list",
+    "external:pickle.load",
+    "external:rnn.RNN",
+    "external:rnn_model.eval",
+    "external:rnn_model.load_state_dict",
+    "external:rnn_model.samples",
+    "external:time.time",
+    "external:torch.load",
+    "file:UNKNOWN",
+    "func:lambda_function.lambda_handler",
+    "model:UNKNOWN",
+    "module:pickle",
+    "module:rnn",
+    "module:time.time",
+    "module:torch",
+    "s3:UNKNOWN"
+  ],
+  "entry": "lambda_function.lambda_handler",
+  "function_summaries": {
+    "lambda_function.lambda_handler": {
+      "early_units": [
+        "external:boto3.s3.Client.download_file",
+        "external:builtins.open",
+        "external:list",
+        "external:pickle.load",
+        "external:rnn.RNN",
+        "external:rnn_model.eval",
+        "external:rnn_model.load_state_dict",
+        "external:rnn_model.samples",
+        "external:time.time",
+        "external:torch.load",
+        "file:UNKNOWN",
+        "func:lambda_function.lambda_handler",
+        "model:UNKNOWN",
+        "module:pickle",
+        "module:rnn",
+        "module:time.time",
+        "module:torch",
+        "s3:UNKNOWN"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    }
+  },
+  "resources": [
+    "file:UNKNOWN",
+    "model:UNKNOWN",
+    "s3:UNKNOWN"
+  ],
+  "source": "serverless-faas-workbench/aws/cpu-memory/model_serving/rnn_generate_character_level",
+  "unknowns": [],
+  "warnings": []
+}

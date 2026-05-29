@@ -1,0 +1,10 @@
+[package]
+name = "earlyws-uffd-handler"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+libc = "0.2.186"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.149"
+vmm-sys-util = { version = "0.15.0", features = ["with-serde"] }

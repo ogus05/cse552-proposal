@@ -1,0 +1,283 @@
+{
+  "call_graph": {
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:106:16": [
+      "boto3.client"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:110:12": [
+      "time.time"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:111:20": [],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:111:39": [
+      "uuid.uuid4"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:112:4": [
+      "boto3.s3.Client.download_file"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:116:16": [
+      "execute.image_processing"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:118:12": [
+      "time.time"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:120:8": [
+      "boto3.s3.Client.upload_file"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:17:10": [
+      "image.transpose"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:18:4": [
+      "img.save"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:19:4": [
+      "path_list.append"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:22:10": [
+      "image.transpose"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:23:4": [
+      "img.save"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:24:4": [
+      "path_list.append"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:32:10": [
+      "image.transpose"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:33:4": [
+      "img.save"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:34:4": [
+      "path_list.append"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:37:10": [
+      "image.transpose"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:38:4": [
+      "img.save"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:39:4": [
+      "path_list.append"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:42:10": [
+      "image.transpose"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:43:4": [
+      "img.save"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:44:4": [
+      "path_list.append"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:52:10": [
+      "image.filter"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:53:4": [
+      "img.save"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:54:4": [
+      "path_list.append"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:57:10": [
+      "image.filter"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:58:4": [
+      "img.save"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:59:4": [
+      "path_list.append"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:62:10": [
+      "image.filter"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:63:4": [
+      "img.save"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:64:4": [
+      "path_list.append"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:71:10": [
+      "image.convert"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:72:4": [
+      "img.save"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:78:4": [
+      "image.thumbnail"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:79:4": [
+      "image.save"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:85:9": [
+      "PIL.Image.open"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:86:21": [
+      "execute.flip"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:87:21": [
+      "execute.rotate"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:88:21": [
+      "execute.filter"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:89:21": [
+      "execute.gray_scale"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py:90:21": [
+      "execute.resize"
+    ]
+  },
+  "early_units": [
+    "external:PIL.Image.open",
+    "external:boto3.client",
+    "external:boto3.s3.Client.download_file",
+    "external:boto3.s3.Client.upload_file",
+    "external:image.convert",
+    "external:image.filter",
+    "external:image.save",
+    "external:image.thumbnail",
+    "external:image.transpose",
+    "external:img.save",
+    "external:path_list.append",
+    "external:time.time",
+    "external:uuid.uuid4",
+    "file:UNKNOWN",
+    "func:execute.filter",
+    "func:execute.flip",
+    "func:execute.gray_scale",
+    "func:execute.image_processing",
+    "func:execute.main",
+    "func:execute.resize",
+    "func:execute.rotate",
+    "module:PIL.Image",
+    "module:PIL.ImageFilter",
+    "module:boto3",
+    "module:time",
+    "module:uuid",
+    "s3:UNKNOWN",
+    "unknown:unresolved_call"
+  ],
+  "entry": "execute.main",
+  "function_summaries": {
+    "execute.filter": {
+      "early_units": [
+        "external:image.filter",
+        "external:img.save",
+        "external:path_list.append",
+        "func:execute.filter",
+        "module:PIL.ImageFilter"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "execute.flip": {
+      "early_units": [
+        "external:image.transpose",
+        "external:img.save",
+        "external:path_list.append",
+        "func:execute.flip",
+        "module:PIL.Image"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "execute.gray_scale": {
+      "early_units": [
+        "external:image.convert",
+        "external:img.save",
+        "func:execute.gray_scale"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "execute.image_processing": {
+      "early_units": [
+        "external:PIL.Image.open",
+        "external:image.convert",
+        "external:image.filter",
+        "external:image.save",
+        "external:image.thumbnail",
+        "external:image.transpose",
+        "external:img.save",
+        "external:path_list.append",
+        "file:UNKNOWN",
+        "func:execute.filter",
+        "func:execute.flip",
+        "func:execute.gray_scale",
+        "func:execute.image_processing",
+        "func:execute.resize",
+        "func:execute.rotate",
+        "module:PIL.Image",
+        "module:PIL.ImageFilter"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "execute.main": {
+      "early_units": [
+        "external:PIL.Image.open",
+        "external:boto3.client",
+        "external:boto3.s3.Client.download_file",
+        "external:boto3.s3.Client.upload_file",
+        "external:image.convert",
+        "external:image.filter",
+        "external:image.save",
+        "external:image.thumbnail",
+        "external:image.transpose",
+        "external:img.save",
+        "external:path_list.append",
+        "external:time.time",
+        "external:uuid.uuid4",
+        "file:UNKNOWN",
+        "func:execute.filter",
+        "func:execute.flip",
+        "func:execute.gray_scale",
+        "func:execute.image_processing",
+        "func:execute.main",
+        "func:execute.resize",
+        "func:execute.rotate",
+        "module:PIL.Image",
+        "module:PIL.ImageFilter",
+        "module:boto3",
+        "module:time",
+        "module:uuid",
+        "s3:UNKNOWN",
+        "unknown:unresolved_call"
+      ],
+      "may_output": true,
+      "may_return_without_output": true
+    },
+    "execute.resize": {
+      "early_units": [
+        "external:image.save",
+        "external:image.thumbnail",
+        "func:execute.resize"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "execute.rotate": {
+      "early_units": [
+        "external:image.transpose",
+        "external:img.save",
+        "external:path_list.append",
+        "func:execute.rotate",
+        "module:PIL.Image"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    }
+  },
+  "resources": [
+    "file:UNKNOWN",
+    "s3:UNKNOWN"
+  ],
+  "source": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing",
+  "unknowns": [
+    {
+      "detail": "'/tmp/{}{}'.format",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_image_processing/execute.py",
+      "line": 111,
+      "reason": "unresolved_call"
+    }
+  ],
+  "warnings": []
+}

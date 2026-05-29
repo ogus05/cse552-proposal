@@ -1,0 +1,78 @@
+{
+  "call_graph": {
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_chameleon/execute.py:23:34": [
+      "time.time"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_chameleon/execute.py:28:12": [
+      "time.time"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_chameleon/execute.py:29:11": [
+      "chameleon.PageTemplate"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_chameleon/execute.py:32:13": [
+      "range"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_chameleon/execute.py:38:11": [
+      "chameleon.PageTemplate.render"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_chameleon/execute.py:41:35": [
+      "time.time"
+    ]
+  },
+  "early_units": [
+    "external:chameleon.PageTemplate",
+    "external:chameleon.PageTemplate.render",
+    "external:range",
+    "external:time.time",
+    "func:execute.main",
+    "module:chameleon.PageTemplate",
+    "module:time",
+    "unknown:unsupported_assignment"
+  ],
+  "entry": "execute.main",
+  "function_summaries": {
+    "execute.main": {
+      "early_units": [
+        "external:chameleon.PageTemplate",
+        "external:chameleon.PageTemplate.render",
+        "external:range",
+        "external:time.time",
+        "func:execute.main",
+        "module:chameleon.PageTemplate",
+        "module:time",
+        "unknown:unsupported_assignment"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    }
+  },
+  "resources": [],
+  "source": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_chameleon",
+  "unknowns": [
+    {
+      "detail": "assignment target is unsupported",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_chameleon/execute.py",
+      "line": 23,
+      "reason": "unsupported_assignment"
+    },
+    {
+      "detail": "assignment target is unsupported",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_chameleon/execute.py",
+      "line": 33,
+      "reason": "unsupported_assignment"
+    },
+    {
+      "detail": "assignment target is unsupported",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_chameleon/execute.py",
+      "line": 40,
+      "reason": "unsupported_assignment"
+    },
+    {
+      "detail": "assignment target is unsupported",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_chameleon/execute.py",
+      "line": 41,
+      "reason": "unsupported_assignment"
+    }
+  ],
+  "warnings": []
+}

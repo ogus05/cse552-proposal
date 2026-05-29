@@ -1,0 +1,10 @@
+benchmark: module_alias.py
+entry: module_alias.handler
+expected:
+  early_units:
+    - func:module_alias.handler
+    - module:json
+    - external:json.loads
+    - module:PIL.Image
+    - external:PIL.Image.open
+    - file:input.jpg

@@ -1,0 +1,128 @@
+{
+  "call_graph": {
+    "serverless-faas-workbench/aws/disk/random_disk_io/lambda_function.py:11:12": [
+      "os.urandom"
+    ],
+    "serverless-faas-workbench/aws/disk/random_disk_io/lambda_function.py:14:12": [
+      "time.time"
+    ],
+    "serverless-faas-workbench/aws/disk/random_disk_io/lambda_function.py:15:9": [
+      "builtins.open"
+    ],
+    "serverless-faas-workbench/aws/disk/random_disk_io/lambda_function.py:16:17": [
+      "range"
+    ],
+    "serverless-faas-workbench/aws/disk/random_disk_io/lambda_function.py:17:12": [
+      "builtins.open:file_handle.seek"
+    ],
+    "serverless-faas-workbench/aws/disk/random_disk_io/lambda_function.py:17:19": [
+      "random.randrange"
+    ],
+    "serverless-faas-workbench/aws/disk/random_disk_io/lambda_function.py:18:12": [
+      "builtins.open:file_handle.write"
+    ],
+    "serverless-faas-workbench/aws/disk/random_disk_io/lambda_function.py:19:8": [
+      "builtins.open:file_handle.flush"
+    ],
+    "serverless-faas-workbench/aws/disk/random_disk_io/lambda_function.py:20:17": [
+      "builtins.open:file_handle.fileno"
+    ],
+    "serverless-faas-workbench/aws/disk/random_disk_io/lambda_function.py:20:8": [
+      "os.fsync"
+    ],
+    "serverless-faas-workbench/aws/disk/random_disk_io/lambda_function.py:24:13": [
+      "subprocess.check_output"
+    ],
+    "serverless-faas-workbench/aws/disk/random_disk_io/lambda_function.py:25:4": [
+      "print"
+    ],
+    "serverless-faas-workbench/aws/disk/random_disk_io/lambda_function.py:27:12": [
+      "time.time"
+    ],
+    "serverless-faas-workbench/aws/disk/random_disk_io/lambda_function.py:28:9": [
+      "builtins.open"
+    ],
+    "serverless-faas-workbench/aws/disk/random_disk_io/lambda_function.py:29:17": [
+      "range"
+    ],
+    "serverless-faas-workbench/aws/disk/random_disk_io/lambda_function.py:30:12": [
+      "builtins.open:file_handle.seek"
+    ],
+    "serverless-faas-workbench/aws/disk/random_disk_io/lambda_function.py:30:19": [
+      "random.randrange"
+    ],
+    "serverless-faas-workbench/aws/disk/random_disk_io/lambda_function.py:31:12": [
+      "builtins.open:file_handle.read"
+    ],
+    "serverless-faas-workbench/aws/disk/random_disk_io/lambda_function.py:35:9": [
+      "subprocess.Popen"
+    ],
+    "serverless-faas-workbench/aws/disk/random_disk_io/lambda_function.py:36:4": [
+      "rm.communicate"
+    ],
+    "serverless-faas-workbench/aws/disk/random_disk_io/lambda_function.py:8:16": [
+      "int"
+    ]
+  },
+  "early_units": [
+    "external:builtins.open",
+    "external:builtins.open:file_handle.fileno",
+    "external:builtins.open:file_handle.flush",
+    "external:builtins.open:file_handle.read",
+    "external:builtins.open:file_handle.seek",
+    "external:builtins.open:file_handle.write",
+    "external:int",
+    "external:os.fsync",
+    "external:os.urandom",
+    "external:print",
+    "external:random.randrange",
+    "external:range",
+    "external:rm.communicate",
+    "external:subprocess.Popen",
+    "external:subprocess.check_output",
+    "external:time.time",
+    "file:/tmp/file",
+    "func:lambda_function.lambda_handler",
+    "module:os",
+    "module:random",
+    "module:subprocess",
+    "module:time.time"
+  ],
+  "entry": "lambda_function.lambda_handler",
+  "function_summaries": {
+    "lambda_function.lambda_handler": {
+      "early_units": [
+        "external:builtins.open",
+        "external:builtins.open:file_handle.fileno",
+        "external:builtins.open:file_handle.flush",
+        "external:builtins.open:file_handle.read",
+        "external:builtins.open:file_handle.seek",
+        "external:builtins.open:file_handle.write",
+        "external:int",
+        "external:os.fsync",
+        "external:os.urandom",
+        "external:print",
+        "external:random.randrange",
+        "external:range",
+        "external:rm.communicate",
+        "external:subprocess.Popen",
+        "external:subprocess.check_output",
+        "external:time.time",
+        "file:/tmp/file",
+        "func:lambda_function.lambda_handler",
+        "module:os",
+        "module:random",
+        "module:subprocess",
+        "module:time.time"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    }
+  },
+  "resources": [
+    "file:/tmp/file"
+  ],
+  "source": "serverless-faas-workbench/aws/disk/random_disk_io",
+  "unknowns": [],
+  "warnings": []
+}

@@ -1,0 +1,9 @@
+benchmark: direct_chain.py
+entry: direct_chain.handler
+expected:
+  early_units:
+    - func:direct_chain.handler
+    - func:direct_chain.load_model
+    - func:direct_chain.preprocess
+    - external:builtins.open
+    - file:model.pkl

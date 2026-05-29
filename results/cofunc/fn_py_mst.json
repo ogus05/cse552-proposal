@@ -1,0 +1,36 @@
+{
+  "call_graph": {
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_mst/execute.py:5:11": [
+      "event.get"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_mst/execute.py:7:12": [
+      "igraph.Graph.Barabasi"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_mst/execute.py:9:13": [
+      "graph.spanning_tree"
+    ]
+  },
+  "early_units": [
+    "external:event.get",
+    "external:graph.spanning_tree",
+    "external:igraph.Graph.Barabasi",
+    "func:execute.handler"
+  ],
+  "entry": "execute.handler",
+  "function_summaries": {
+    "execute.handler": {
+      "early_units": [
+        "external:event.get",
+        "external:graph.spanning_tree",
+        "external:igraph.Graph.Barabasi",
+        "func:execute.handler"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    }
+  },
+  "resources": [],
+  "source": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_mst",
+  "unknowns": [],
+  "warnings": []
+}

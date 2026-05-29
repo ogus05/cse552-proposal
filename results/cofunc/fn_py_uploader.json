@@ -1,0 +1,90 @@
+{
+  "call_graph": {
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_uploader/execute.py:13:20": [
+      "event.get"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_uploader/execute.py:14:10": [
+      "event.get"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_uploader/execute.py:15:11": [
+      "os.path.basename"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_uploader/execute.py:16:20": [],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_uploader/execute.py:18:20": [
+      "datetime.datetime.now"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_uploader/execute.py:19:4": [
+      "urllib.request.urlretrieve"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_uploader/execute.py:20:11": [
+      "os.path.getsize"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_uploader/execute.py:21:18": [
+      "datetime.datetime.now"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_uploader/execute.py:23:19": [
+      "datetime.datetime.now"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_uploader/execute.py:24:15": [
+      "cofunc.storage.Client.upload"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_uploader/execute.py:25:17": []
+  },
+  "early_units": [
+    "external:cofunc.storage.Client.upload",
+    "external:datetime.datetime.now",
+    "external:event.get",
+    "external:os.path.basename",
+    "external:os.path.getsize",
+    "external:urllib.request.urlretrieve",
+    "func:execute.handler",
+    "s3:UNKNOWN",
+    "unknown:unresolved_call",
+    "url:UNKNOWN"
+  ],
+  "entry": "execute.handler",
+  "function_summaries": {
+    "execute.handler": {
+      "early_units": [
+        "external:cofunc.storage.Client.upload",
+        "external:datetime.datetime.now",
+        "external:event.get",
+        "external:os.path.basename",
+        "external:os.path.getsize",
+        "external:urllib.request.urlretrieve",
+        "func:execute.handler",
+        "s3:UNKNOWN",
+        "unknown:unresolved_call",
+        "url:UNKNOWN"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    }
+  },
+  "resources": [
+    "s3:UNKNOWN",
+    "url:UNKNOWN"
+  ],
+  "source": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_uploader",
+  "unknowns": [
+    {
+      "detail": "event.get('bucket').get",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_uploader/execute.py",
+      "line": 13,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "event.get('object').get",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_uploader/execute.py",
+      "line": 14,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "'/tmp/{}'.format",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_uploader/execute.py",
+      "line": 16,
+      "reason": "unresolved_call"
+    }
+  ],
+  "warnings": []
+}

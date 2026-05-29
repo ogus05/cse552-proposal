@@ -1,0 +1,138 @@
+{
+  "call_graph": {
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_face_detection/execute.py:16:19": [
+      "cv2.CascadeClassifier"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_face_detection/execute.py:18:12": [
+      "cv2.imread"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_face_detection/execute.py:20:17": [
+      "cv2.cvtColor"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_face_detection/execute.py:22:12": [
+      "face_cascade.detectMultiScale"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_face_detection/execute.py:25:8": [
+      "cv2.rectangle"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_face_detection/execute.py:27:4": [
+      "cv2.imwrite"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_face_detection/execute.py:45:16": [
+      "boto3.client"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_face_detection/execute.py:50:40": [
+      "uuid.uuid4"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_face_detection/execute.py:51:37": [
+      "uuid.uuid4"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_face_detection/execute.py:53:12": [
+      "time.time"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_face_detection/execute.py:54:4": [
+      "boto3.s3.Client.download_file"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_face_detection/execute.py:55:4": [
+      "boto3.s3.Client.download_file"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_face_detection/execute.py:59:18": [
+      "execute.image_processing"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_face_detection/execute.py:61:12": [
+      "time.time"
+    ],
+    "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_face_detection/execute.py:62:4": [
+      "boto3.s3.Client.upload_file"
+    ]
+  },
+  "early_units": [
+    "external:boto3.client",
+    "external:boto3.s3.Client.download_file",
+    "external:boto3.s3.Client.upload_file",
+    "external:cv2.CascadeClassifier",
+    "external:cv2.cvtColor",
+    "external:cv2.imread",
+    "external:cv2.imwrite",
+    "external:cv2.rectangle",
+    "external:face_cascade.detectMultiScale",
+    "external:time.time",
+    "external:uuid.uuid4",
+    "func:execute.image_processing",
+    "func:execute.main",
+    "module:boto3",
+    "module:cv2",
+    "module:uuid",
+    "s3:UNKNOWN",
+    "unknown:unresolved_call",
+    "unknown:unsupported_unpack"
+  ],
+  "entry": "execute.main",
+  "function_summaries": {
+    "execute.image_processing": {
+      "early_units": [
+        "external:cv2.CascadeClassifier",
+        "external:cv2.cvtColor",
+        "external:cv2.imread",
+        "external:cv2.imwrite",
+        "external:cv2.rectangle",
+        "external:face_cascade.detectMultiScale",
+        "func:execute.image_processing",
+        "module:cv2",
+        "unknown:unsupported_unpack"
+      ],
+      "may_output": false,
+      "may_return_without_output": true
+    },
+    "execute.main": {
+      "early_units": [
+        "external:boto3.client",
+        "external:boto3.s3.Client.download_file",
+        "external:boto3.s3.Client.upload_file",
+        "external:cv2.CascadeClassifier",
+        "external:cv2.cvtColor",
+        "external:cv2.imread",
+        "external:cv2.imwrite",
+        "external:cv2.rectangle",
+        "external:face_cascade.detectMultiScale",
+        "external:time.time",
+        "external:uuid.uuid4",
+        "func:execute.image_processing",
+        "func:execute.main",
+        "module:boto3",
+        "module:cv2",
+        "module:uuid",
+        "s3:UNKNOWN",
+        "unknown:unresolved_call",
+        "unknown:unsupported_unpack"
+      ],
+      "may_output": true,
+      "may_return_without_output": false
+    }
+  },
+  "resources": [
+    "s3:UNKNOWN"
+  ],
+  "source": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_face_detection",
+  "unknowns": [
+    {
+      "detail": "loop target unpacking is unsupported",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_face_detection/execute.py",
+      "line": 24,
+      "reason": "unsupported_unpack"
+    },
+    {
+      "detail": "'{}{}'.format",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_face_detection/execute.py",
+      "line": 50,
+      "reason": "unresolved_call"
+    },
+    {
+      "detail": "'{}{}'.format",
+      "file": "/home/ogus05/office/cofunc-artifact/testcases/testcases/fn_py_face_detection/execute.py",
+      "line": 51,
+      "reason": "unresolved_call"
+    }
+  ],
+  "warnings": []
+}

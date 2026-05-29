@@ -1,0 +1,7 @@
+benchmark: function_value.py
+entry: function_value.handler
+expected:
+  early_units:
+    - func:function_value.handler
+    - func:function_value.a
+    - func:function_value.b
